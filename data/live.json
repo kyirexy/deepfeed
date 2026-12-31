@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "ok": true,
   "mock": false,
-  "generatedAt": "2026-12-30T23:36:08.916391Z",
+  "generatedAt": "2026-12-31T06:13:17.648150Z",
   "collection": {
     "scope": "公开新闻 RSS + SearXNG 跨站搜索 + RSSHub 审核路由",
     "noLogin": true,
@@ -38,24 +38,24 @@
   },
   "stats": {
     "itemCount": 5000,
-    "newItemCount": 107,
+    "newItemCount": 114,
     "excludedItemCount": 1,
     "providerChecks": 27,
-    "providerSuccess": 26,
-    "providerFailure": 1,
+    "providerSuccess": 27,
+    "providerFailure": 0,
     "providerSkipped": 0,
     "byProviderType": {
-      "metasearch": 612,
-      "news_rss": 4181,
+      "metasearch": 613,
+      "news_rss": 4180,
       "rsshub": 198,
       "unknown": 9
     },
     "byPlatform": {
-      "TapTap": 285,
+      "TapTap": 286,
       "抖音": 314,
       "知乎": 13,
       "B站": 168,
-      "新闻/行业媒体": 4181,
+      "新闻/行业媒体": 4180,
       "贴吧": 1,
       "小红书": 29,
       "未知": 9
@@ -68,9 +68,9 @@
       "query": "梦回甄嬛传 游戏",
       "platform": "news",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null,
-      "elapsedMs": 254
+      "elapsedMs": 199
     },
     {
       "provider": "Google News RSS",
@@ -80,17 +80,17 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "elapsedMs": 303
+      "elapsedMs": 301
     },
     {
       "provider": "Bing News RSS",
       "providerType": "news_rss",
       "query": "梦回甄嬛传 小游戏",
       "platform": "news",
-      "ok": false,
-      "count": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 41",
-      "elapsedMs": 199
+      "ok": true,
+      "count": 6,
+      "error": null,
+      "elapsedMs": 227
     },
     {
       "provider": "Google News RSS",
@@ -100,7 +100,7 @@
       "ok": true,
       "count": 24,
       "error": null,
-      "elapsedMs": 267
+      "elapsedMs": 264
     },
     {
       "provider": "Bing News RSS",
@@ -110,7 +110,7 @@
       "ok": true,
       "count": 8,
       "error": null,
-      "elapsedMs": 233
+      "elapsedMs": 211
     },
     {
       "provider": "Google News RSS",
@@ -120,7 +120,7 @@
       "ok": true,
       "count": 18,
       "error": null,
-      "elapsedMs": 325
+      "elapsedMs": 315
     },
     {
       "provider": "Bing News RSS",
@@ -128,9 +128,9 @@
       "query": "小游戏 玩家 评价",
       "platform": "news",
       "ok": true,
-      "count": 10,
+      "count": 12,
       "error": null,
-      "elapsedMs": 265
+      "elapsedMs": 197
     },
     {
       "provider": "Google News RSS",
@@ -138,9 +138,9 @@
       "query": "小游戏 玩家 评价",
       "platform": "news",
       "ok": true,
-      "count": 65,
+      "count": 66,
       "error": null,
-      "elapsedMs": 332
+      "elapsedMs": 337
     },
     {
       "provider": "Bing News RSS",
@@ -150,7 +150,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "elapsedMs": 193
+      "elapsedMs": 176
     },
     {
       "provider": "Google News RSS",
@@ -158,9 +158,9 @@
       "query": "小游戏 投诉 风险",
       "platform": "news",
       "ok": true,
-      "count": 12,
+      "count": 13,
       "error": null,
-      "elapsedMs": 336
+      "elapsedMs": 264
     },
     {
       "provider": "SearXNG",
@@ -168,10 +168,10 @@
       "query": "\"梦回甄嬛传\" 小游戏 site:douyin.com",
       "platform": "douyin",
       "ok": true,
-      "count": 5,
-      "rawCount": 5,
+      "count": 4,
+      "rawCount": 4,
       "error": null,
-      "elapsedMs": 570
+      "elapsedMs": 349
     },
     {
       "provider": "SearXNG",
@@ -182,7 +182,7 @@
       "count": 3,
       "rawCount": 3,
       "error": null,
-      "elapsedMs": 246
+      "elapsedMs": 164
     },
     {
       "provider": "SearXNG",
@@ -193,7 +193,7 @@
       "count": 0,
       "rawCount": 0,
       "error": null,
-      "elapsedMs": 193
+      "elapsedMs": 135
     },
     {
       "provider": "SearXNG",
@@ -204,7 +204,7 @@
       "count": 0,
       "rawCount": 0,
       "error": null,
-      "elapsedMs": 200
+      "elapsedMs": 113
     },
     {
       "provider": "SearXNG",
@@ -213,9 +213,9 @@
       "platform": "bilibili",
       "ok": true,
       "count": 12,
-      "rawCount": 17,
+      "rawCount": 16,
       "error": null,
-      "elapsedMs": 229
+      "elapsedMs": 212
     },
     {
       "provider": "SearXNG",
@@ -226,7 +226,7 @@
       "count": 0,
       "rawCount": 0,
       "error": null,
-      "elapsedMs": 153
+      "elapsedMs": 135
     },
     {
       "provider": "SearXNG",
@@ -234,10 +234,10 @@
       "query": "\"梦回甄嬛传\" 小游戏 site:taptap.cn",
       "platform": "taptap",
       "ok": true,
-      "count": 10,
-      "rawCount": 10,
+      "count": 12,
+      "rawCount": 12,
       "error": null,
-      "elapsedMs": 204
+      "elapsedMs": 206
     },
     {
       "provider": "SearXNG",
@@ -245,10 +245,10 @@
       "query": "\"梦回甄嬛传\" 游戏 评价 site:taptap.cn",
       "platform": "taptap",
       "ok": true,
-      "count": 9,
-      "rawCount": 9,
+      "count": 11,
+      "rawCount": 11,
       "error": null,
-      "elapsedMs": 183
+      "elapsedMs": 197
     },
     {
       "provider": "SearXNG",
@@ -259,7 +259,7 @@
       "count": 0,
       "rawCount": 0,
       "error": null,
-      "elapsedMs": 142
+      "elapsedMs": 136
     },
     {
       "provider": "SearXNG",
@@ -270,7 +270,7 @@
       "count": 0,
       "rawCount": 0,
       "error": null,
-      "elapsedMs": 143
+      "elapsedMs": 129
     },
     {
       "provider": "SearXNG",
@@ -281,7 +281,7 @@
       "count": 1,
       "rawCount": 1,
       "error": null,
-      "elapsedMs": 161
+      "elapsedMs": 143
     },
     {
       "provider": "SearXNG",
@@ -292,7 +292,7 @@
       "count": 0,
       "rawCount": 0,
       "error": null,
-      "elapsedMs": 379
+      "elapsedMs": 146
     },
     {
       "provider": "SearXNG",
@@ -303,7 +303,7 @@
       "count": 0,
       "rawCount": 0,
       "error": null,
-      "elapsedMs": 131
+      "elapsedMs": 122
     },
     {
       "provider": "SearXNG",
@@ -314,7 +314,7 @@
       "count": 0,
       "rawCount": 0,
       "error": null,
-      "elapsedMs": 182
+      "elapsedMs": 123
     },
     {
       "provider": "RSSHub",
@@ -326,7 +326,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "elapsedMs": 2048
+      "elapsedMs": 2168
     },
     {
       "provider": "RSSHub",
@@ -338,7 +338,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "elapsedMs": 775
+      "elapsedMs": 957
     },
     {
       "provider": "RSSHub",
@@ -350,7 +350,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "elapsedMs": 1662
+      "elapsedMs": 1487
     }
   ],
   "itemCount": 5000,
@@ -367,8 +367,42 @@
       "description": "22小时前 ... ... TapTap 梦回甄嬛传社区论坛，这里有完整细致的梦回甄嬛传游戏攻略，精彩繁多的梦回甄嬛传玩家视频，让您在最火爆的游戏社区找到志同道合的游戏 ... 小院嬉雪 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-10-02T05:33:47.974591Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "搜索发现",
+      "accessLevel": "搜索发现",
+      "platform": "taptap",
+      "platformLabel": "TapTap",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 60,
+      "isRelevant": true,
+      "matchedAliases": [
+        "梦回甄嬛传"
+      ],
+      "matchedTerms": [
+        "游戏"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": 0.3333333333333333,
+      "analysisStatus": "unclassified",
+      "seenCount": 398
+    },
+    {
+      "id": "live-54ed79f8bfc42c599812df94",
+      "title": "梦回甄嬛传- 官方下载 - TapTap",
+      "url": "https://www.taptap.cn/app/900993",
+      "source": "taptap.cn",
+      "provider": "SearXNG",
+      "providerType": "metasearch",
+      "engine": "google cse",
+      "query": "\"梦回甄嬛传\" 游戏 评价 site:taptap.cn",
+      "description": "既能重温旧时光里的爱恨悲欢，也能够拥有属于你自己的宫闱际遇。 目前游戏仍在打磨优化阶段，还有很多内容在持续完善。 社区是我们和大家沟通的重要地方，往后角色爆料、美食风物、剧情片段，都会在这里陆续放出。",
+      "publishedAt": null,
+      "firstSeenAt": "2026-09-20T20:47:29.861148Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "taptap",
@@ -387,41 +421,7 @@
       "isExcluded": false,
       "rawProviderScore": 0.5,
       "analysisStatus": "unclassified",
-      "seenCount": 396
-    },
-    {
-      "id": "live-54ed79f8bfc42c599812df94",
-      "title": "梦回甄嬛传- 官方下载 - TapTap",
-      "url": "https://www.taptap.cn/app/900993",
-      "source": "taptap.cn",
-      "provider": "SearXNG",
-      "providerType": "metasearch",
-      "engine": "google cse",
-      "query": "\"梦回甄嬛传\" 游戏 评价 site:taptap.cn",
-      "description": "既能重温旧时光里的爱恨悲欢，也能够拥有属于你自己的宫闱际遇。 目前游戏仍在打磨优化阶段，还有很多内容在持续完善。 社区是我们和大家沟通的重要地方，往后角色爆料、美食风物、剧情片段，都会在这里陆续放出。",
-      "publishedAt": null,
-      "firstSeenAt": "2026-09-20T20:47:29.861148Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
-      "mode": "搜索发现",
-      "accessLevel": "搜索发现",
-      "platform": "taptap",
-      "platformLabel": "TapTap",
-      "gameId": "mhzhz",
-      "gameName": "梦回甄嬛传",
-      "relevanceScore": 60,
-      "isRelevant": true,
-      "matchedAliases": [
-        "梦回甄嬛传"
-      ],
-      "matchedTerms": [
-        "游戏"
-      ],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": 1.0,
-      "analysisStatus": "unclassified",
-      "seenCount": 376
+      "seenCount": 378
     },
     {
       "id": "live-96fffb0a48e26e1798a6e998",
@@ -435,8 +435,8 @@
       "description": "... 梦回甄嬛传综合讨论- TapTap 梦回甄嬛传论坛. 下载App ... 角色故事｜年世兰·灼灼风华，难抵宫墙恨深. 小胖橘. 修改于09/04631 浏览综合. TapTap. 她是宠冠六宫的华妃娘娘 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-11-02T15:44:49.395450Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "taptap",
@@ -453,9 +453,9 @@
       ],
       "excludedTerms": [],
       "isExcluded": false,
-      "rawProviderScore": 0.16666666666666666,
+      "rawProviderScore": 0.14285714285714285,
       "analysisStatus": "unclassified",
-      "seenCount": 183
+      "seenCount": 185
     },
     {
       "id": "live-241dfbe056fc71b48658dc78",
@@ -469,8 +469,8 @@
       "description": "2026年12月6日 ... 梦回甄嬛传最新体力如何领取#梦回甄嬛传#抖音. 00:00. 梦回甄嬛传最新体力如何领取#梦回甄嬛传#抖音小游戏#甄嬛传#模拟经营#解压小游戏. 2. 魔兽无限宏 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-12-08T18:16:32.891955Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "douyin",
@@ -491,7 +491,7 @@
       "isExcluded": false,
       "rawProviderScore": 1.0,
       "analysisStatus": "unclassified",
-      "seenCount": 108
+      "seenCount": 110
     },
     {
       "id": "live-d61560263c9343502f71d28f",
@@ -505,8 +505,8 @@
       "description": "2026年12月11日 ... 游戏新知. 游戏新知. (◍°∇°◍)微信公 ... 三七互娱除了在Merge-2这种大热赛道上储备了《Merge Hope: Build & Story》、发行了《梦回甄嬛传》 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-12-12T05:51:15.495947Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "zhihu",
@@ -526,7 +526,7 @@
       "isExcluded": false,
       "rawProviderScore": 1.0,
       "analysisStatus": "unclassified",
-      "seenCount": 49
+      "seenCount": 50
     },
     {
       "id": "live-add35b6a0e2d44908fa5b8e7",
@@ -540,8 +540,8 @@
       "description": "... 小主安好喵～相信各位最近都有接触到”番外差事“这一玩法，奖励虽丰厚，可若缺了指定番外卡， ... 梦回甄嬛传. 【玩法介绍】番外差事怎么做？点击查看超详细攻略~. 小胖橘. 09 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-12-15T10:02:14.662381Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "taptap",
@@ -559,9 +559,9 @@
       ],
       "excludedTerms": [],
       "isExcluded": false,
-      "rawProviderScore": 0.25,
+      "rawProviderScore": 0.2,
       "analysisStatus": "unclassified",
-      "seenCount": 90
+      "seenCount": 92
     },
     {
       "id": "live-585235265dee4dadd52bb5dd",
@@ -575,8 +575,8 @@
       "description": "2026年12月6日 ... 《梦回甄嬛传》带你前排吃瓜，亲历每一个高光时刻！ 0. 新中式上衣鱼尾裙 ... 游戏体验！推荐和排雷，大家可以参考一下哦～ #主机游戏#switch ...",
       "publishedAt": null,
       "firstSeenAt": "2026-12-19T11:58:40.610162Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "douyin",
@@ -595,7 +595,7 @@
       "isExcluded": false,
       "rawProviderScore": 0.5,
       "analysisStatus": "unclassified",
-      "seenCount": 63
+      "seenCount": 65
     },
     {
       "id": "live-20d23a65c4f7ab4b8f52a193",
@@ -609,8 +609,8 @@
       "description": "2026年12月10日 ... TapTap. 梦回甄嬛传icon · 梦回甄嬛传. 5.7. 女性向合成宫斗 · 前往论坛. 评论. 相关. 只看作者. 最热. 登录 后发表回复并参与互动. 去异世界冒险了. 评论 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-12-20T21:33:12.330262Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "taptap",
@@ -627,9 +627,9 @@
       ],
       "excludedTerms": [],
       "isExcluded": false,
-      "rawProviderScore": 0.3333333333333333,
+      "rawProviderScore": 0.25,
       "analysisStatus": "unclassified",
-      "seenCount": 56
+      "seenCount": 58
     },
     {
       "id": "live-fc9e2811989c3298e0ea8c17",
@@ -643,8 +643,8 @@
       "description": "2026年12月21日 ... ... （游戏公司请加），相关视频：我在古代有座城-小良，我在古代有座城-雯雯，梦回甄嬛传-雯雯，游戏搬砖一天俩小时100-200+，蜀门-小瑶，我在古代有座城—壳壳.",
       "publishedAt": null,
       "firstSeenAt": "2026-12-21T15:07:52.750867Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "bilibili",
@@ -663,7 +663,7 @@
       "isExcluded": false,
       "rawProviderScore": 0.125,
       "analysisStatus": "unclassified",
-      "seenCount": 26
+      "seenCount": 27
     },
     {
       "id": "live-d740535cb4f1ce544a5e4067",
@@ -677,8 +677,8 @@
       "description": "2026年12月21日 ... ... 方洽谈：JC_9177play（游戏公司请加），相关视频：梦回甄嬛传—鱼子酱，怀孕风波！，甄嬛如厕！，找茬萌萌探：月饼小摊，梦回甄嬛传—壳壳，蜀门-小玉.",
       "publishedAt": null,
       "firstSeenAt": "2026-12-22T00:29:41.414625Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "bilibili",
@@ -697,7 +697,7 @@
       "isExcluded": false,
       "rawProviderScore": 0.5,
       "analysisStatus": "unclassified",
-      "seenCount": 25
+      "seenCount": 26
     },
     {
       "id": "live-ffa15b00f9ad24227daef12f",
@@ -711,8 +711,8 @@
       "description": "一方面，近年来与《甄嬛传》做过联动的游戏已有22 款，从《一梦江湖》《闪耀暖暖》到《盛世芳华》《叫我万岁爷》《逆水寒》；另一方面，同名题材里《梦回甄嬛传》《甄嬛传 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-11-22T19:33:48.143225Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "taptap",
@@ -729,9 +729,9 @@
       ],
       "excludedTerms": [],
       "isExcluded": false,
-      "rawProviderScore": 0.3333333333333333,
+      "rawProviderScore": 0.1111111111111111,
       "analysisStatus": "unclassified",
-      "seenCount": 53
+      "seenCount": 54
     },
     {
       "id": "live-024298ae7bd6ac5fc4908d59",
@@ -745,8 +745,8 @@
       "description": "2026年12月20日 ... ... （游戏公司请加），相关视频：花痴姐（鱼子酱）看元元切片仙人指路全程脸爆炸红哈哈哈，梦回甄嬛传-小初，梦回甄嬛传—鱼子酱，九牧之野-干娘廷廷（11.29） ...",
       "publishedAt": null,
       "firstSeenAt": "2026-12-24T22:50:05.163529Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "bilibili",
@@ -765,7 +765,7 @@
       "isExcluded": false,
       "rawProviderScore": 0.14285714285714285,
       "analysisStatus": "unclassified",
-      "seenCount": 17
+      "seenCount": 18
     },
     {
       "id": "live-e97f16f3409d9767dd9b2619",
@@ -779,8 +779,8 @@
       "description": "2026年12月5日 ... ... 游戏, 作者简介商务联系+微信： Alen3658，相关视频：梦回甄嬛传-缘子，梦回甄嬛传-雅痞，梦回甄嬛传-小甜，梦回甄嬛传-小杨，打小就私通，假如华妃有 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-12-21T05:32:56.916753Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "bilibili",
@@ -799,7 +799,7 @@
       "isExcluded": false,
       "rawProviderScore": 1.0,
       "analysisStatus": "unclassified",
-      "seenCount": 26
+      "seenCount": 27
     },
     {
       "id": "live-06fb1b1a24009cd40f6e52a8",
@@ -813,8 +813,8 @@
       "description": "2026年12月15日 ... ... （游戏公司请加），相关视频：我叫：MT崛起-嗲嗲，来财，又充了一分钱。，梦回甄嬛传-小 ... 梦回甄嬛传-小初. 53 0. 15:17. App. 梦回甄嬛传-小初. 挑战把 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-12-25T13:41:02.870904Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "bilibili",
@@ -833,7 +833,7 @@
       "isExcluded": false,
       "rawProviderScore": 0.2,
       "analysisStatus": "unclassified",
-      "seenCount": 14
+      "seenCount": 15
     },
     {
       "id": "live-13f48ad9115d92d3b33d4f51",
@@ -847,8 +847,8 @@
       "description": "2026年12月5日 ... App. 【大长今成长篇】韩尚宫与崔尚宫比赛“煮饭”获胜成为当之无愧的御膳厨房最高尚宫. 梦回甄嬛传-王力豪. 23 1. 10:50. App. 梦回甄嬛传-王力豪.",
       "publishedAt": null,
       "firstSeenAt": "2026-12-12T22:04:50.666805Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "bilibili",
@@ -867,7 +867,7 @@
       "isExcluded": false,
       "rawProviderScore": 0.3333333333333333,
       "analysisStatus": "unclassified",
-      "seenCount": 37
+      "seenCount": 38
     },
     {
       "id": "live-5d15d25329582f20d3b40797",
@@ -881,8 +881,8 @@
       "description": "2026年12月10日 ... 限时不限量，请小主们及时兑换~. 请复制上方兑换码-前往游戏内-点击右上角-兑换码-输入兑换码即可领取福利礼包！ 梦回甄嬛传icon · 梦回甄嬛传. 5.7. 女性 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-12-19T11:58:40.610162Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "taptap",
@@ -901,9 +901,9 @@
       ],
       "excludedTerms": [],
       "isExcluded": false,
-      "rawProviderScore": 0.125,
+      "rawProviderScore": 0.1,
       "analysisStatus": "unclassified",
-      "seenCount": 39
+      "seenCount": 41
     },
     {
       "id": "live-d2b3d5ca571a529896d8d3b5",
@@ -917,8 +917,8 @@
       "description": "... 小主们的成品了喵~. 欢迎小主把拼好的成品晒在评论区，让本橘好好欣赏欣赏~. 表情回应. 梦回甄嬛传icon · 梦回甄嬛传. 5.8. 女性向合成宫斗 · 前往论坛 · 梦回甄嬛传封面.",
       "publishedAt": null,
       "firstSeenAt": "2026-10-22T11:48:01.797198Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "taptap",
@@ -936,9 +936,9 @@
       ],
       "excludedTerms": [],
       "isExcluded": false,
-      "rawProviderScore": 0.1111111111111111,
+      "rawProviderScore": 0.09090909090909091,
       "analysisStatus": "unclassified",
-      "seenCount": 63
+      "seenCount": 65
     },
     {
       "id": "live-a698e435ab570bfabe76da5b",
@@ -952,8 +952,8 @@
       "description": "2026年12月11日 ... ... 方洽谈：JC_9177play（游戏公司请加），相关视频：九牧之野-干娘廷廷（11.29），蜀门-小玉，造化仙府—壳壳，蜀门-小玉，造化仙府—老道，梦回甄嬛传-小初.",
       "publishedAt": null,
       "firstSeenAt": "2026-12-22T23:01:20.454255Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "bilibili",
@@ -972,7 +972,7 @@
       "isExcluded": false,
       "rawProviderScore": 0.09090909090909091,
       "analysisStatus": "unclassified",
-      "seenCount": 18
+      "seenCount": 19
     },
     {
       "id": "live-90bddabf86c1b0f6d1ac65a8",
@@ -986,8 +986,8 @@
       "description": "2026年12月1日 ... 《梦回甄嬛传》两两合成搞定后宫琐事，解压又好玩！ 0. 叮～你的御膳房订单已送达！《梦回甄嬛传》两两合成搞定后宫琐事，解压又好玩！ 0. #游戏日常很 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-12-04T20:46:25.826182Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "douyin",
@@ -1007,7 +1007,7 @@
       "isExcluded": false,
       "rawProviderScore": 0.3333333333333333,
       "analysisStatus": "unclassified",
-      "seenCount": 50
+      "seenCount": 52
     },
     {
       "id": "live-48d8f996bef11485962927b7",
@@ -1021,8 +1021,8 @@
       "description": "... ，宫里夜里的灯都早熄了 皇上忽来翊坤宫，炭火添了又添 茶温了两盏，雪落了一夜，这夜还长大雪来临，小主也要注意保暖 小主所在地的冬日是何景色？ ... 梦回甄嬛传. 【 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-12-14T07:49:40.464637Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "taptap",
@@ -1037,9 +1037,9 @@
       "matchedTerms": [],
       "excludedTerms": [],
       "isExcluded": false,
-      "rawProviderScore": 0.14285714285714285,
+      "rawProviderScore": 0.1111111111111111,
       "analysisStatus": "unclassified",
-      "seenCount": 49
+      "seenCount": 51
     },
     {
       "id": "live-9dfbf791ea2f542d80a06326",
@@ -1053,8 +1053,8 @@
       "description": "3天前 ... ... （游戏公司请加），相关视频：梦回甄嬛传-小初，梦回甄嬛传—鱼子酱，梦回甄嬛传—壳壳，梦回甄嬛传-小新，九牧之野-干娘廷廷（11.29），我在古代有座城-小新.",
       "publishedAt": null,
       "firstSeenAt": "2026-12-29T19:55:06.232466Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "bilibili",
@@ -1073,7 +1073,7 @@
       "isExcluded": false,
       "rawProviderScore": 0.16666666666666666,
       "analysisStatus": "unclassified",
-      "seenCount": 4
+      "seenCount": 5
     },
     {
       "id": "live-953df1cb6ae772bad98bc385",
@@ -1087,8 +1087,8 @@
       "description": "16小时前 ... ... （游戏公司请加），相关视频：我在古代有座城-雯雯，斗罗大陆：第十魂环-安少，我在古代有座城-小 ... ，梦回甄嬛传-雯雯.",
       "publishedAt": null,
       "firstSeenAt": "2026-12-29T19:55:06.232466Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "bilibili",
@@ -1107,7 +1107,7 @@
       "isExcluded": false,
       "rawProviderScore": 0.1,
       "analysisStatus": "unclassified",
-      "seenCount": 4
+      "seenCount": 5
     },
     {
       "id": "live-34ccb2434eb58c23aca0c362",
@@ -1121,8 +1121,8 @@
       "description": "21小时前 ... ... （游戏公司请加），相关视频：石器时代-安少，斗罗大陆：第十魂环-安少，梦回甄嬛传-雯雯，我在古代有座城-小新，【帝成】真人版！！！，我叫：MT崛起 ...",
       "publishedAt": null,
       "firstSeenAt": "2026-12-29T19:55:06.232466Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索发现",
       "accessLevel": "搜索发现",
       "platform": "bilibili",
@@ -1141,7 +1141,208 @@
       "isExcluded": false,
       "rawProviderScore": 0.1111111111111111,
       "analysisStatus": "unclassified",
-      "seenCount": 4
+      "seenCount": 5
+    },
+    {
+      "id": "live-8c4dcdde39b1ef775a851300",
+      "title": "【后宫闲趣】朋友圈｜堆雪人大作战，小院嬉雪正当时 - TapTap",
+      "url": "https://www.taptap.cn/moment/880526281081357486?group_id=1334973",
+      "source": "taptap.cn",
+      "provider": "SearXNG",
+      "providerType": "metasearch",
+      "engine": "google cse",
+      "query": "\"梦回甄嬛传\" 游戏 评价 site:taptap.cn",
+      "description": "2026年12月11日 ... 小主最喜欢在雪天做什么呢？ 快移步至评论区分享吧～. 梦回甄嬛传icon.",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-21T05:32:56.916753Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "搜索发现",
+      "accessLevel": "搜索发现",
+      "platform": "taptap",
+      "platformLabel": "TapTap",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 42,
+      "isRelevant": true,
+      "matchedAliases": [
+        "梦回甄嬛传"
+      ],
+      "matchedTerms": [],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": 0.16666666666666666,
+      "analysisStatus": "unclassified",
+      "seenCount": 39
+    },
+    {
+      "id": "live-bd68c97410e8479706754908",
+      "title": "正版IP包装的自动数值卡镇魂街破晓开喷 - 抖音精选",
+      "url": "https://jingxuan.douyin.com/m/video/7715002720428068966",
+      "source": "jingxuan.douyin.com",
+      "provider": "SearXNG",
+      "providerType": "metasearch",
+      "engine": "google cse",
+      "query": "\"梦回甄嬛传\" 小游戏 site:douyin.com",
+      "description": "2026年12月3日 ... 02:01 · 甄嬛传手游开喷，剧情选择加抽卡闯关评分4 甄嬛传手游开喷，剧情选择加抽卡闯关评分4，此视频不带任何针对性后宫甄嬛传梦回甄嬛传甄嬛传归来.",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-30T14:20:17.595198Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "搜索发现",
+      "accessLevel": "搜索发现",
+      "platform": "douyin",
+      "platformLabel": "抖音",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 42,
+      "isRelevant": true,
+      "matchedAliases": [
+        "梦回甄嬛传"
+      ],
+      "matchedTerms": [],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": 1.0,
+      "analysisStatus": "unclassified",
+      "seenCount": 3
+    },
+    {
+      "id": "live-845cda00fc97394b36148f24",
+      "title": "梦回甄嬛传-小良 - Bilibili",
+      "url": "https://www.bilibili.com/video/BV1aw22znEYR",
+      "source": "bilibili.com",
+      "provider": "SearXNG",
+      "providerType": "metasearch",
+      "engine": "google cse",
+      "query": "\"梦回甄嬛传\" 小游戏 site:bilibili.com",
+      "description": "17小时前 ... ... ，爆笑沙雕集锦，你所不知道的游戏知识， ... 梦回甄嬛传-小良. 星途互娱文化传媒. 相关推荐. 查看更多. 原始征途-小良.",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "搜索发现",
+      "accessLevel": "搜索发现",
+      "platform": "bilibili",
+      "platformLabel": "B站",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 60,
+      "isRelevant": true,
+      "matchedAliases": [
+        "梦回甄嬛传"
+      ],
+      "matchedTerms": [
+        "游戏"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": 0.25,
+      "analysisStatus": "unclassified",
+      "seenCount": 2
+    },
+    {
+      "id": "live-6b0ab98a4c49687f228d24c3",
+      "title": "【后宫闲趣】朋友圈｜西洋使团新鲜事：红帽老人悄送礼 - TapTap",
+      "url": "https://www.taptap.cn/moment/885843500275337682?group_id=1334973",
+      "source": "taptap.cn",
+      "provider": "SearXNG",
+      "providerType": "metasearch",
+      "engine": "google cse",
+      "query": "\"梦回甄嬛传\" 游戏 评价 site:taptap.cn",
+      "description": "5天前 ... ... ，什么圣诞节、圣诞老人，闻所未闻✨甄嬛听着觉得新奇有趣 诸位小主快随她的朋友圈一瞧究竟~ 小主们看到这条朋友圈，会想回复什么呢？ ... 梦回甄嬛传. 【 ...",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-29T07:00:33.854511Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "搜索发现",
+      "accessLevel": "搜索发现",
+      "platform": "taptap",
+      "platformLabel": "TapTap",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 50,
+      "isRelevant": true,
+      "matchedAliases": [
+        "梦回甄嬛传"
+      ],
+      "matchedTerms": [
+        "游戏"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": 0.125,
+      "analysisStatus": "unclassified",
+      "seenCount": 10
+    },
+    {
+      "id": "live-e2974f282d8bedc5a1e22c25",
+      "title": "桃园-云歌（试）_游戏热门视频 - Bilibili",
+      "url": "https://www.bilibili.com/video/BV1S3CXzoEXQ",
+      "source": "bilibili.com",
+      "provider": "SearXNG",
+      "providerType": "metasearch",
+      "engine": "google cse",
+      "query": "\"梦回甄嬛传\" 小游戏 site:bilibili.com",
+      "description": "2026年12月14日 ... ... 方洽谈：JC_9177play（游戏公司请加），相关视频：最强小队-云歌，造化仙府—老道，梦回甄嬛传-小初，勇士之心-大飞，蜀门-小玉，梦回甄嬛传—鱼子酱.",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-23T22:53:31.738304Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "搜索发现",
+      "accessLevel": "搜索发现",
+      "platform": "bilibili",
+      "platformLabel": "B站",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 50,
+      "isRelevant": true,
+      "matchedAliases": [
+        "梦回甄嬛传"
+      ],
+      "matchedTerms": [
+        "游戏"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": 0.08333333333333333,
+      "analysisStatus": "unclassified",
+      "seenCount": 17
+    },
+    {
+      "id": "live-a0923be4dce7db67c0c9eb55",
+      "title": "四个月三款甄嬛游戏：最晚来的正版手游只有7.1分 - TapTap",
+      "url": "https://www.taptap.cn/moment/887248535827778620",
+      "source": "taptap.cn",
+      "provider": "SearXNG",
+      "providerType": "metasearch",
+      "engine": "google cse",
+      "query": "\"梦回甄嬛传\" 游戏 评价 site:taptap.cn",
+      "description": "1天前 ... 报道里引游戏研究所Pro 的监测：12 月28 日《甄嬛传：归来》在微信小游戏畅销榜第12，《梦回甄嬛传》第52。也难怪App Store 的介绍页上专门加了一句 ...",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "搜索发现",
+      "accessLevel": "搜索发现",
+      "platform": "taptap",
+      "platformLabel": "TapTap",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 58,
+      "isRelevant": true,
+      "matchedAliases": [
+        "梦回甄嬛传"
+      ],
+      "matchedTerms": [
+        "游戏",
+        "三七互娱"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": 1.0,
+      "analysisStatus": "unclassified",
+      "seenCount": 2
     },
     {
       "id": "live-975197b6178c84c23311863d",
@@ -1178,70 +1379,6 @@
       "seenCount": 17
     },
     {
-      "id": "live-8c4dcdde39b1ef775a851300",
-      "title": "【后宫闲趣】朋友圈｜堆雪人大作战，小院嬉雪正当时 - TapTap",
-      "url": "https://www.taptap.cn/moment/880526281081357486?group_id=1334973",
-      "source": "taptap.cn",
-      "provider": "SearXNG",
-      "providerType": "metasearch",
-      "engine": "google cse",
-      "query": "\"梦回甄嬛传\" 游戏 评价 site:taptap.cn",
-      "description": "2026年12月11日 ... 小主最喜欢在雪天做什么呢？ 快移步至评论区分享吧～. 梦回甄嬛传icon.",
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-21T05:32:56.916753Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
-      "mode": "搜索发现",
-      "accessLevel": "搜索发现",
-      "platform": "taptap",
-      "platformLabel": "TapTap",
-      "gameId": "mhzhz",
-      "gameName": "梦回甄嬛传",
-      "relevanceScore": 42,
-      "isRelevant": true,
-      "matchedAliases": [
-        "梦回甄嬛传"
-      ],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": 0.2,
-      "analysisStatus": "unclassified",
-      "seenCount": 37
-    },
-    {
-      "id": "live-bd68c97410e8479706754908",
-      "title": "正版IP包装的自动数值卡镇魂街破晓开喷 - 抖音精选",
-      "url": "https://jingxuan.douyin.com/m/video/7715002720428068966",
-      "source": "jingxuan.douyin.com",
-      "provider": "SearXNG",
-      "providerType": "metasearch",
-      "engine": "google cse",
-      "query": "\"梦回甄嬛传\" 小游戏 site:douyin.com",
-      "description": "2026年12月3日 ... 02:01 · 甄嬛传手游开喷，剧情选择加抽卡闯关评分4 甄嬛传手游开喷，剧情选择加抽卡闯关评分4，此视频不带任何针对性后宫甄嬛传梦回甄嬛传甄嬛传归来.",
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-30T14:20:17.595198Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
-      "mode": "搜索发现",
-      "accessLevel": "搜索发现",
-      "platform": "douyin",
-      "platformLabel": "抖音",
-      "gameId": "mhzhz",
-      "gameName": "梦回甄嬛传",
-      "relevanceScore": 42,
-      "isRelevant": true,
-      "matchedAliases": [
-        "梦回甄嬛传"
-      ],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": 1.0,
-      "analysisStatus": "unclassified",
-      "seenCount": 2
-    },
-    {
       "id": "live-bb1e648a4ec63b7ef8e73278",
       "title": "竖版暗黑刷宝放置评分2，此视频不带任何针对性神奇生物进化我的勇者",
       "url": "https://jingxuan.douyin.com/m/video/7714605979778694322",
@@ -1276,36 +1413,32 @@
       "seenCount": 1
     },
     {
-      "id": "live-845cda00fc97394b36148f24",
-      "title": "梦回甄嬛传-小良 - Bilibili",
-      "url": "https://www.bilibili.com/video/BV1aw22znEYR",
-      "source": "bilibili.com",
-      "provider": "SearXNG",
-      "providerType": "metasearch",
-      "engine": "google cse",
-      "query": "\"梦回甄嬛传\" 小游戏 site:bilibili.com",
-      "description": "10小时前 ... ... ，爆笑沙雕集锦，你所不知道的游戏知识， ... 梦回甄嬛传-小良. 星途互娱文化传媒. 相关推荐. 查看更多. 原始征途-小良.",
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-30T23:36:08.916391Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
-      "mode": "搜索发现",
-      "accessLevel": "搜索发现",
-      "platform": "bilibili",
-      "platformLabel": "B站",
-      "gameId": "mhzhz",
-      "gameName": "梦回甄嬛传",
-      "relevanceScore": 60,
+      "id": "live-26bbaae36245a17aadb45a9d",
+      "title": "小高和刚盛赞卡普空2026年三款游戏，原田胜弘也表认同 ｜#游戏资讯 ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27f70f44d1f8e04ea812b38ba75&url=https%3A%2F%2Fwww.sohu.com%2Fa%2F1122317194_122598898&c=2396714192201300262&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "小游戏 玩家 评价",
+      "description": "在对2026年的游戏进行回顾时，《弹丸论破》和《百日战纪》的创作者小高和刚特别提到了卡普空（Capcom）即将推出的三款游戏：《鬼武者》、《识质存在》和《生化危机9：安魂曲》。他表示这三款游戏都让他印象深刻，尤其是卡普空在同一年能够推出如此多优秀的作品，令他感到意外。 原田胜弘的认可 与小高和刚的看法相呼应的是《铁拳》前总监原田胜弘，他在谈及今年的游戏大奖（TGA）时表示，如果没有《给他爱6》的参 ...",
+      "publishedAt": "2026-12-30T15:15:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": null,
+      "gameName": null,
+      "relevanceScore": 35,
       "isRelevant": true,
-      "matchedAliases": [
-        "梦回甄嬛传"
-      ],
-      "matchedTerms": [
-        "游戏"
-      ],
+      "matchedAliases": [],
+      "matchedTerms": [],
       "excludedTerms": [],
       "isExcluded": false,
-      "rawProviderScore": 0.25,
+      "rawProviderScore": null,
       "analysisStatus": "unclassified",
       "seenCount": 1
     },
@@ -1321,8 +1454,8 @@
       "description": "增长数据、AI买量、品类机会，巨量引擎2026游戏行业大会讲了什么？ News.QQ.com",
       "publishedAt": "2026-12-30T14:33:05Z",
       "firstSeenAt": "2026-12-30T23:36:08.916391Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -1339,7 +1472,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 2
+      "seenCount": 4
     },
     {
       "id": "live-70bae065fdd97661478f5e60",
@@ -1377,38 +1510,34 @@
       "seenCount": 7
     },
     {
-      "id": "live-6b0ab98a4c49687f228d24c3",
-      "title": "【后宫闲趣】朋友圈｜西洋使团新鲜事：红帽老人悄送礼 - TapTap",
-      "url": "https://www.taptap.cn/moment/885843500275337682?group_id=1334973",
-      "source": "taptap.cn",
-      "provider": "SearXNG",
-      "providerType": "metasearch",
-      "engine": "google cse",
-      "query": "\"梦回甄嬛传\" 游戏 评价 site:taptap.cn",
-      "description": "4天前 ... ... ，什么圣诞节、圣诞老人，闻所未闻✨甄嬛听着觉得新奇有趣 诸位小主快随她的朋友圈一瞧究竟~ 小主们看到这条朋友圈，会想回复什么呢？ ... 梦回甄嬛传. 【 ...",
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-29T07:00:33.854511Z",
-      "lastSeenAt": "2026-12-30T14:20:17.595198Z",
-      "collectedAt": "2026-12-30T14:20:17.595198Z",
-      "mode": "搜索发现",
-      "accessLevel": "搜索发现",
-      "platform": "taptap",
-      "platformLabel": "TapTap",
-      "gameId": "mhzhz",
-      "gameName": "梦回甄嬛传",
-      "relevanceScore": 50,
+      "id": "live-f6deafbb710f8f11e76ec899",
+      "title": "《幻兽帕鲁》发行与传播负责人WePlay访谈：中国游戏市场最具潜力",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27f70f44d1f8e04ea812b38ba75&url=https%3A%2F%2Fwww.sohu.com%2Fa%2F1122180229_258858&c=6548999483764313572&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "小游戏 玩家 评价",
+      "description": "在一众“缝合怪”游戏中，《幻兽帕鲁》的表现无疑相当出色。 自2024年1月19日开启“抢先体验”后，《幻兽帕鲁》凭借集捉宠、生存建造、射击等于一体的复合玩法，被玩家社区津津乐道，仅用三天就卖出了足足500万份。据分析机构Alinea Analytics估算，截至2026年7月21日，《幻兽帕鲁》累计销量约为3050万份。 在《幻兽帕鲁》大获成功后，开发这款游戏的Pocketpair也以此为起点，开 ...",
+      "publishedAt": "2026-12-30T11:33:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": null,
+      "gameName": null,
+      "relevanceScore": 35,
       "isRelevant": true,
-      "matchedAliases": [
-        "梦回甄嬛传"
-      ],
-      "matchedTerms": [
-        "游戏"
-      ],
+      "matchedAliases": [],
+      "matchedTerms": [],
       "excludedTerms": [],
       "isExcluded": false,
-      "rawProviderScore": 0.14285714285714285,
+      "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 8
+      "seenCount": 1
     },
     {
       "id": "live-d94692d5759bc2ec388c2f2b",
@@ -1471,6 +1600,36 @@
       "excludedTerms": [],
       "isExcluded": false,
       "rawProviderScore": 0.08333333333333333,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
+      "id": "live-eab044561c2d1a126ac1f278",
+      "title": "谁才是实至名归?只看M站评分，2026年度游戏TOP10",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27f70f44d1f8e04ea812b38ba75&url=https%3A%2F%2Fwww.msn.com%2Fzh-cn%2Fgaming%2F%25E6%25B8%25B8%25E6%2588%258F%25E5%25B9%25B3%25E5%258F%25B0%2F%25E8%25B0%2581%25E6%2589%258D%25E6%2598%25AF%25E5%25AE%259E%25E8%2587%25B3%25E5%2590%258D%25E5%25BD%2592-%25E5%258F%25AA%25E7%259C%258Bm%25E7%25AB%2599%25E8%25AF%2584%25E5%2588%2586-2026%25E5%25B9%25B4%25E5%25BA%25A6%25E6%25B8%25B8%25E6%2588%258Ftop10%2Far-AA2kAIP3&c=9828947910326375885&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "小游戏 玩家 评价",
+      "description": "【本文由小黑盒作者@Yizhixiaoyun于12月30日发布，转载请标明出处！】 如果排除所有玩家评价，只看媒体评分的话，2026年的年度游戏排名如下： 第1名：《GTA6》（98分） 第2名：《塞尔达传说：时之笛》（95分） 第3名：《大步走》（91分） 第4名：《极限竞速：地平线6》（90分） 第5名：《挖掘者米娜》（90分） 第6名：《空之轨迹 ...",
+      "publishedAt": "2026-12-29T21:41:11Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": null,
+      "gameName": null,
+      "relevanceScore": 35,
+      "isRelevant": true,
+      "matchedAliases": [],
+      "matchedTerms": [],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
       "analysisStatus": "unclassified",
       "seenCount": 1
     },
@@ -1647,6 +1806,36 @@
       "firstSeenAt": "2026-12-30T23:36:08.916391Z",
       "lastSeenAt": "2026-12-30T23:36:08.916391Z",
       "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": null,
+      "gameName": null,
+      "relevanceScore": 35,
+      "isRelevant": true,
+      "matchedAliases": [],
+      "matchedTerms": [],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
+      "id": "live-0b346464311c725a0fc1336a",
+      "title": "3007亿、超60款手游前100、小游戏增40%：广东游戏成绩单出炉",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27eb31b42e0b79a25ec4a5d4066&url=https%3A%2F%2Fwww.msn.cn%2Fzh-cn%2Fmoney%2F%25E7%25BB%258F%25E6%25B5%258E%2F3007%25E4%25BA%25BF-%25E8%25B6%258560%25E6%25AC%25BE%25E6%2589%258B%25E6%25B8%25B8%25E5%2589%258D100-%25E5%25B0%258F%25E6%25B8%25B8%25E6%2588%258F%25E5%25A2%259E40-%25E5%25B9%25BF%25E4%25B8%259C%25E6%25B8%25B8%25E6%2588%258F%25E6%2588%2590%25E7%25BB%25A9%25E5%258D%2595%25E5%2587%25BA%25E7%2582%2589%2Far-AA2kAcOe&c=5825084398112212319&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "小游戏 行业 舆情",
+      "description": "12月29日，2026广东游戏产业年会在广州开幕。 会上，广东省游戏产业协会执行会长鲁晓昆发布《2026年广东游戏产业数据报告》（以下简称《报告》），以详实的数据，全方位呈现广东游戏产业在研发、出海、生态建设等维度的进阶成果。 广东 ...",
+      "publishedAt": "2026-12-29T18:34:48Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -1859,6 +2048,72 @@
       "seenCount": 1
     },
     {
+      "id": "live-6826925084f452e0fad50e38",
+      "title": "甄嬛今年有点忙，四个月出了三款游戏",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27d7f0348db962600d2c4da91ed&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20261229A0I21M00&c=807508512519726123&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "梦回甄嬛传 游戏",
+      "description": "证券之星 王梓旭开播15年，三七互娱、吉比特都盯上了《甄嬛传》。今年的游戏圈，倒是赶上了一场《甄嬛传》热。12月29日，由吉比特旗下雷霆游戏代理发行的《甄嬛传》迎来全平台公测。为了给新游戏造势，雷霆请来了剧中安陵容的扮演者陶昕然担任代言人，还有另外四位原剧演员参与其中。不过，在苹果App ...",
+      "publishedAt": "2026-12-29T13:18:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 16,
+      "isRelevant": false,
+      "matchedAliases": [],
+      "matchedTerms": [
+        "游戏",
+        "三七互娱"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
+      "id": "live-c11d3d0f1332750f50771a07",
+      "title": "甄嬛今年有点忙，四个月出了三款游戏",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27e1b074e5b9954e73c86fdb7be&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20261229A0I21M00&c=807508512519726123&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "梦回甄嬛传 小游戏",
+      "description": "证券之星 王梓旭开播15年，三七互娱、吉比特都盯上了《甄嬛传》。今年的游戏圈，倒是赶上了一场《甄嬛传》热。12月29日，由吉比特旗下雷霆游戏代理发行的《甄嬛传》迎来全平台公测。为了给新游戏造势，雷霆请来了剧中安陵容的扮演者陶昕然担任代言人，还有另外四位原剧演员参与其中。不过，在苹果App ...",
+      "publishedAt": "2026-12-29T13:18:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 16,
+      "isRelevant": false,
+      "matchedAliases": [],
+      "matchedTerms": [
+        "游戏",
+        "三七互娱"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
       "id": "live-fa3f58c048b777a5060a23fa",
       "title": "甄嬛今年有点忙，四个月出了三款游戏_行业新闻 - 证券之星",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oMDZsTm5EaDVJVWVJSVRkTWp1UEU3WkFCbXhfWTg1di0zbVZDRzhONTQxOUUyMlQwVENLNWF3ZTAtVlF2ZTE2S3kzTVlvZThLM2dsLVJNVjRJX3A3dmJreXl1SFI?oc=5",
@@ -1932,8 +2187,8 @@
       "description": "国内首家！航空公司“跨界”做互动小游戏 上观",
       "publishedAt": "2026-12-29T08:39:00Z",
       "firstSeenAt": "2026-12-29T19:55:06.232466Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -1948,7 +2203,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 4
+      "seenCount": 5
     },
     {
       "id": "live-497e9f770ef377f45d71b040",
@@ -2009,40 +2264,6 @@
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
       "seenCount": 1
-    },
-    {
-      "id": "live-e2974f282d8bedc5a1e22c25",
-      "title": "桃园-云歌（试）_游戏热门视频 - Bilibili",
-      "url": "https://www.bilibili.com/video/BV1S3CXzoEXQ",
-      "source": "bilibili.com",
-      "provider": "SearXNG",
-      "providerType": "metasearch",
-      "engine": "google cse",
-      "query": "\"梦回甄嬛传\" 小游戏 site:bilibili.com",
-      "description": "2026年12月14日 ... ... 方洽谈：JC_9177play（游戏公司请加），相关视频：最强小队-云歌，造化仙府—老道，梦回甄嬛传-小初，勇士之心-大飞，蜀门-小玉，梦回甄嬛传—鱼子酱.",
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-23T22:53:31.738304Z",
-      "lastSeenAt": "2026-12-29T07:00:33.854511Z",
-      "collectedAt": "2026-12-29T07:00:33.854511Z",
-      "mode": "搜索发现",
-      "accessLevel": "搜索发现",
-      "platform": "bilibili",
-      "platformLabel": "B站",
-      "gameId": "mhzhz",
-      "gameName": "梦回甄嬛传",
-      "relevanceScore": 50,
-      "isRelevant": true,
-      "matchedAliases": [
-        "梦回甄嬛传"
-      ],
-      "matchedTerms": [
-        "游戏"
-      ],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": 0.1111111111111111,
-      "analysisStatus": "unclassified",
-      "seenCount": 16
     },
     {
       "id": "live-767e1db27734b6e3401c0e35",
@@ -2195,8 +2416,8 @@
       "description": "国内航司首家！春秋航空上线飞行主题互动小游戏 中国民航网",
       "publishedAt": "2026-12-29T06:39:00Z",
       "firstSeenAt": "2026-12-29T19:55:06.232466Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -2211,7 +2432,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 4
+      "seenCount": 5
     },
     {
       "id": "live-2aed81b9e6ce03d1b5139b6e",
@@ -2625,8 +2846,8 @@
       "description": "别的挺好的，就是广告太ex了，一个弹一个再弹一个再弹一个，不看了想回到游戏还回不去，一回去又开始弹弹弹",
       "publishedAt": "2026-12-28T00:49:57Z",
       "firstSeenAt": "2026-12-28T06:20:00.474568Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -2643,7 +2864,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 7
+      "seenCount": 8
     },
     {
       "id": "live-d3f9bf671e400baddad71fb3",
@@ -2749,6 +2970,36 @@
       "firstSeenAt": "2026-12-30T23:36:08.916391Z",
       "lastSeenAt": "2026-12-30T23:36:08.916391Z",
       "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": null,
+      "gameName": null,
+      "relevanceScore": 35,
+      "isRelevant": true,
+      "matchedAliases": [],
+      "matchedTerms": [],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
+      "id": "live-3dd9e73a70c59bc4b85592e8",
+      "title": "8款游戏靠持续更新挽回Steam口碑 《红色沙漠》升至特别好评",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27f70f44d1f8e04ea812b38ba75&url=https%3A%2F%2Fwww.msn.com%2Fzh-cn%2Fgaming%2F%25E7%2594%25B5%25E8%2584%2591%25E6%25B8%25B8%25E6%2588%258F%2F8%25E6%25AC%25BE%25E6%25B8%25B8%25E6%2588%258F%25E9%259D%25A0%25E6%258C%2581%25E7%25BB%25AD%25E6%259B%25B4%25E6%2596%25B0%25E6%258C%25BD%25E5%259B%259Esteam%25E5%258F%25A3%25E7%25A2%2591-%25E7%25BA%25A2%25E8%2589%25B2%25E6%25B2%2599%25E6%25BC%25A0-%25E5%258D%2587%25E8%2587%25B3%25E7%2589%25B9%25E5%2588%25AB%25E5%25A5%25BD%25E8%25AF%2584%2Far-AA2ksdCu&c=859754879262778594&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "小游戏 玩家 评价",
+      "description": "《红色沙漠》《城市：天际线2》等8款游戏在Steam上都曾只拿到“褒贬不一”的评价，经过持续更新，今年的整体或近期好评率均曾达到70%以上，升至“多半好评”或更高。其中，《红色沙漠》的整体评价已升至“特别好评”，《城市：天际线2》则是最近30天的好评率一度达到80%，整体评价仍为“褒贬不一”。这些评价仅涵盖PC（Steam）版，其他平台的情况可能有所不同。《黑色沙漠》开发商Pearl Abyss制 ...",
+      "publishedAt": "2026-12-27T23:16:47Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -2911,8 +3162,8 @@
       "description": "刚开始的时候真的还挺好玩的，玩到后面全是要你氪金，不然没体力任务两天才能完成一轮，充的钱多了之后，老是给推那种高价体力活动，吃相真的难看。",
       "publishedAt": "2026-12-27T04:24:35Z",
       "firstSeenAt": "2026-12-27T05:39:32.461119Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -2929,7 +3180,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 10
+      "seenCount": 11
     },
     {
       "id": "live-ec529abb793e7f173153dcd6",
@@ -3245,8 +3496,8 @@
       "description": "平常氪金礼包涨价，看人下菜碟也就算了，积分榜礼包分氪金版和非氪金榜也就算了，但是每轮必来次高级以及顶级产品，我忍不了了，这个游戏每天最多就三次冰冻，每轮都有最高级，除了手搓就只能等冰冻，体力又送的扣扣搜搜的，逼玩家氪金也行，你连玩都不让玩了是什么意思，每轮除了顶级的凤钗和旗袍就是11级灯笼、食物，没有任何喘息空间，除了等冰冻，别无他法，也就意味着每次24小时的限时活动，你根本就完不成，也不知道你们策划是干什么的，非要把玩家都逼得玩不下去，弃游就满意了，玩了两个多月，真感觉累了",
       "publishedAt": "2026-12-24T14:57:19Z",
       "firstSeenAt": "2026-12-24T22:50:05.163529Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -3263,7 +3514,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 20
+      "seenCount": 21
     },
     {
       "id": "live-0d60fc4bb6e4db250f95eb28",
@@ -3728,8 +3979,8 @@
       "description": "三七互娱勇闯3D消除赛道，新游《Menu Match 3D》想用“餐厅题材+订单制”突破头部垄断 白鲸出海",
       "publishedAt": "2026-12-24T11:02:13Z",
       "firstSeenAt": "2026-12-24T13:47:16.087638Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -3746,7 +3997,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 35
+      "seenCount": 37
     },
     {
       "id": "live-b39468a01367955c64865f5c",
@@ -3760,8 +4011,8 @@
       "description": "Length: 10:34 AuthorID: 2084596432 Play: 110 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,tag",
       "publishedAt": "2026-12-24T10:21:57Z",
       "firstSeenAt": "2026-12-24T13:47:16.087638Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -3778,7 +4029,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 5
+      "seenCount": 6
     },
     {
       "id": "live-74f3bf7efa0c84e3131fb43a",
@@ -3914,8 +4165,8 @@
       "description": "还是蛮喜欢里面的画风的~急性子不推荐玩！玩的小程序每天85体力＋签到~群里捡漏剪刀 这次更新完每轮都有10-11级物品~只能卡冰！策划运营出来聊聊",
       "publishedAt": "2026-12-23T20:06:44Z",
       "firstSeenAt": "2026-12-23T22:53:31.738304Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -3932,7 +4183,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 20
+      "seenCount": 21
     },
     {
       "id": "live-abeb4a7357e244a698628403",
@@ -3946,8 +4197,8 @@
       "description": "Length: 08:20 AuthorID: 3546944655853683 Play: 113 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,tag",
       "publishedAt": "2026-12-23T17:04:14Z",
       "firstSeenAt": "2026-12-24T13:47:16.087638Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -3964,7 +4215,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 18
+      "seenCount": 19
     },
     {
       "id": "live-d87acc0b1f5b69addb461a5a",
@@ -4189,8 +4440,8 @@
       "description": "Length: 08:28 AuthorID: 3546944655853683 Play: 108 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title",
       "publishedAt": "2026-12-23T12:13:27Z",
       "firstSeenAt": "2026-12-24T13:47:16.087638Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -4207,7 +4458,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 18
+      "seenCount": 19
     },
     {
       "id": "live-9b9bc8f0aeb5466020f4e3b7",
@@ -5044,11 +5295,11 @@
       "providerType": "rsshub",
       "engine": null,
       "query": "梦回甄嬛传 游戏",
-      "description": "Length: 10:31 AuthorID: 3546849891846862 Play: 126 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title",
+      "description": "Length: 10:31 AuthorID: 3546849891846862 Play: 127 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title",
       "publishedAt": "2026-12-20T11:34:51Z",
       "firstSeenAt": "2026-12-20T12:07:51.005585Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -5065,7 +5316,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 30
+      "seenCount": 31
     },
     {
       "id": "live-c9c0cda7d64eef68020f2e95",
@@ -5276,8 +5527,8 @@
       "description": "礼包越来越贵，任务越来越难弄[表情_捂脸哭]",
       "publishedAt": "2026-12-19T17:03:54Z",
       "firstSeenAt": "2026-12-19T21:14:02.707591Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -5294,7 +5545,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 32
+      "seenCount": 33
     },
     {
       "id": "live-ac8f7f714a552c1a3e646cba",
@@ -6171,8 +6422,8 @@
       "description": "纯纯逼氪杀熟游戏，别的游戏越充钱玩儿的越舒服，这个游戏越充钱越难玩，任务难度越高，本来只有两个物品，现在三个物品，越玩越烧心纯圈钱玩意儿",
       "publishedAt": "2026-12-18T10:44:53Z",
       "firstSeenAt": "2026-12-18T12:38:49.888687Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -6189,7 +6440,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 37
+      "seenCount": 38
     },
     {
       "id": "live-02dc568e670f88c9a402b332",
@@ -6203,8 +6454,8 @@
       "description": "福建开展2026年地方金融消费者权益保护宣传活动 新京报",
       "publishedAt": "2026-12-18T08:00:00Z",
       "firstSeenAt": "2026-12-18T12:38:49.888687Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -6219,7 +6470,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 34
+      "seenCount": 35
     },
     {
       "id": "live-012d2f6dc3e78f4c7209bad5",
@@ -6492,8 +6743,8 @@
       "description": "Length: 11:21 AuthorID: 3546697554725704 Play: 117 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,author,tag",
       "publishedAt": "2026-12-17T14:30:23Z",
       "firstSeenAt": "2026-12-18T21:56:18.497777Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -6510,7 +6761,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 36
+      "seenCount": 37
     },
     {
       "id": "live-f816152bbc06554a20f784e2",
@@ -6692,8 +6943,8 @@
       "description": "咱就是说没有客服吗，打不开游戏什么鬼呀",
       "publishedAt": "2026-12-16T16:23:10Z",
       "firstSeenAt": "2026-12-16T17:10:01.840680Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -6710,7 +6961,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 43
+      "seenCount": 44
     },
     {
       "id": "live-9324107129a0868d76e03b72",
@@ -6724,8 +6975,8 @@
       "description": "Length: 10:05 AuthorID: 17514774 Play: 107 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
       "publishedAt": "2026-12-16T10:50:55Z",
       "firstSeenAt": "2026-12-16T17:10:01.840680Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -6742,7 +6993,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 43
+      "seenCount": 44
     },
     {
       "id": "live-6c1816bc154fdadd1eae3185",
@@ -6756,8 +7007,8 @@
       "description": "画面不错音乐有点平淡没有创新 画面还是可以在更新一下",
       "publishedAt": "2026-12-16T07:44:22Z",
       "firstSeenAt": "2026-12-16T17:10:01.840680Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -6774,7 +7025,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 43
+      "seenCount": 44
     },
     {
       "id": "live-e0eb3cbd14e1399ff6061709",
@@ -6824,8 +7075,8 @@
       "description": "Length: 10:38 AuthorID: 519310529 Play: 115 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,tag",
       "publishedAt": "2026-12-15T12:54:19Z",
       "firstSeenAt": "2026-12-16T17:10:01.840680Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -6842,7 +7093,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 43
+      "seenCount": 44
     },
     {
       "id": "live-29e540d8884d3604b08e53f8",
@@ -7820,8 +8071,8 @@
       "description": "Length: 06:30 AuthorID: 3690979569699035 Play: 124 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,author,tag",
       "publishedAt": "2026-12-13T09:46:32Z",
       "firstSeenAt": "2026-12-15T10:02:14.662381Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -7838,7 +8089,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 45
+      "seenCount": 46
     },
     {
       "id": "live-c7c1200e8226f09c8d7fd41e",
@@ -7852,8 +8103,8 @@
       "description": "一直是这个状态，但是我网络是正常的玩别的游戏也很流畅…",
       "publishedAt": "2026-12-13T00:42:26Z",
       "firstSeenAt": "2026-12-13T13:23:04.290555Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -7870,7 +8121,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 47
+      "seenCount": 48
     },
     {
       "id": "live-23ee9b4bc9df0388e31d8b63",
@@ -8079,8 +8330,8 @@
       "description": "游戏公司三季报透视：业绩表现分化 新品考验厂商增长能力 QQ News",
       "publishedAt": "2026-12-12T08:00:00Z",
       "firstSeenAt": "2026-12-18T12:38:49.888687Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -8097,7 +8348,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 69
+      "seenCount": 71
     },
     {
       "id": "live-6dd68d82907544c8d413d8f2",
@@ -8212,8 +8463,8 @@
       "description": "Length: 11:10 AuthorID: 1598475376 Play: 117 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,author,tag",
       "publishedAt": "2026-12-11T12:02:02Z",
       "firstSeenAt": "2026-12-12T22:04:50.666805Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -8230,7 +8481,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 39
+      "seenCount": 40
     },
     {
       "id": "live-ae63ecf7bd3a15857fa740c3",
@@ -8349,8 +8600,8 @@
       "description": "玩家评论：奖励游戏App承诺的真实性如何？ games.gg",
       "publishedAt": "2026-12-11T08:00:00Z",
       "firstSeenAt": "2026-12-12T05:51:15.495947Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -8365,7 +8616,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 47
+      "seenCount": 48
     },
     {
       "id": "live-27f9472d49fe1e4ad9ae0a98",
@@ -8439,8 +8690,8 @@
       "description": "全球收入Top2，女性向游戏为什么还能讲出新的增长故事？ GameRes游资网",
       "publishedAt": "2026-12-11T02:52:56Z",
       "firstSeenAt": "2026-12-12T22:04:50.666805Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -8457,7 +8708,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 45
+      "seenCount": 46
     },
     {
       "id": "live-4a1c97703357f7f6261bdac3",
@@ -8636,8 +8887,8 @@
       "description": "Length: 10:39 AuthorID: 1598475376 Play: 130 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,author,tag",
       "publishedAt": "2026-12-10T11:43:29Z",
       "firstSeenAt": "2026-12-12T05:51:15.495947Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -8654,7 +8905,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 40
+      "seenCount": 41
     },
     {
       "id": "live-d6f1c39b310bbd1db284799e",
@@ -8668,8 +8919,8 @@
       "description": "《GTA 6》《影之刃零》已收录！豆瓣官网正式上线游戏独立栏目 驱动之家",
       "publishedAt": "2026-12-10T08:00:00Z",
       "firstSeenAt": "2026-12-10T14:25:16.717833Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -8684,7 +8935,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 49
+      "seenCount": 50
     },
     {
       "id": "live-8611913c79dec0c7a9e6724f",
@@ -9143,8 +9394,8 @@
       "description": "同时有两个活动进行，收到其中一个活动弹框失败的消息，另一个活动没有任何弹框，但是两个活动进度同时清零了，客服渠道反馈了这个bug，但是他们仿佛读不懂汉字说后台查了没有问题，那这个游戏出现问题是以玩家游戏界面为准还是以后台bug为准？",
       "publishedAt": "2026-12-09T10:50:53Z",
       "firstSeenAt": "2026-12-09T20:51:02.613364Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -9161,7 +9412,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 52
+      "seenCount": 53
     },
     {
       "id": "live-d7789a4c2c102c119fe72274",
@@ -11655,8 +11906,8 @@
       "description": "Length: 09:47 AuthorID: 3747587572109210 Play: 116 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title",
       "publishedAt": "2026-12-08T09:30:47Z",
       "firstSeenAt": "2026-12-09T20:51:02.613364Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -11673,7 +11924,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 52
+      "seenCount": 53
     },
     {
       "id": "live-1e10b4719c8fb1672f6176bb",
@@ -11719,8 +11970,8 @@
       "description": "从产品力到玩家共鸣，这家厂商又立住了 News.QQ.com",
       "publishedAt": "2026-12-08T08:00:00Z",
       "firstSeenAt": "2026-12-10T14:25:16.717833Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -11735,7 +11986,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 25
+      "seenCount": 26
     },
     {
       "id": "live-61acce7d5d9c2ddd3ed192e0",
@@ -11749,8 +12000,8 @@
       "description": "12月8日微信小游戏畅销榜Top100：向僵尸开炮连续第4天霸榜，造化仙府上升17名 QQ News",
       "publishedAt": "2026-12-08T08:00:00Z",
       "firstSeenAt": "2026-12-23T05:56:34.870610Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -11768,7 +12019,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 43
+      "seenCount": 45
     },
     {
       "id": "live-aad1be3a519e9e89086672a2",
@@ -11782,8 +12033,8 @@
       "description": "《点点岛》发售不到三周，销量突破2万份！ 机核GCORES",
       "publishedAt": "2026-12-08T06:48:56Z",
       "firstSeenAt": "2026-12-08T18:16:32.891955Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -11798,7 +12049,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 47
+      "seenCount": 48
     },
     {
       "id": "live-97bc218cb385da73ac1dd7dc",
@@ -12835,8 +13086,8 @@
       "description": "新游曝光：一款年入4000万的黑马，被深圳的小游戏巨头“爆改”了 QQ News",
       "publishedAt": "2026-12-06T14:20:36Z",
       "firstSeenAt": "2026-12-12T22:04:50.666805Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -12851,7 +13102,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 21
+      "seenCount": 22
     },
     {
       "id": "live-a4400565021383348a755fd7",
@@ -12897,8 +13148,8 @@
       "description": "普通人靠AI 做游戏能赚钱吗？别把门槛降低当成成功捷径|Steam|游戏|GTA6|AI_新浪新闻 手机新浪网",
       "publishedAt": "2026-12-06T08:00:00Z",
       "firstSeenAt": "2026-12-18T12:38:49.888687Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -12913,7 +13164,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 25
+      "seenCount": 26
     },
     {
       "id": "live-0705bff6966dc3fb10287d73",
@@ -12927,8 +13178,8 @@
       "description": "12月5日微信小游戏畅销榜Top100：向僵尸开炮升至榜首，6款新上榜 腾讯新闻",
       "publishedAt": "2026-12-06T08:00:00Z",
       "firstSeenAt": "2026-12-21T15:07:52.750867Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -12946,7 +13197,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 32
+      "seenCount": 34
     },
     {
       "id": "live-cec6998c6ffdd1b1d90c08ab",
@@ -13440,8 +13691,8 @@
       "description": "终于可以当宫女体验甄嬛世界啦！剧情视角很新鲜，Q 版可爱，玩着轻松，真是爱了爱了",
       "publishedAt": "2026-12-03T07:10:39Z",
       "firstSeenAt": "2026-12-04T07:52:50.487521Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -13458,7 +13709,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 114
+      "seenCount": 115
     },
     {
       "id": "live-977fdadb2d9ef87dd32a9464",
@@ -14843,8 +15094,8 @@
       "description": "Length: 12:05 AuthorID: 1664652755 Play: 138 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title",
       "publishedAt": "2026-12-02T09:09:46Z",
       "firstSeenAt": "2026-12-03T07:09:23.281919Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -14861,7 +15112,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 63
+      "seenCount": 64
     },
     {
       "id": "live-3d21db57ee79bc7e640bee32",
@@ -15038,8 +15289,8 @@
       "description": "权威！11月百强小游戏：三七互娱、天纵网络、欢游互动亮眼！益世界《疯狂水世界》持续霸榜抖小！ QQ News",
       "publishedAt": "2026-12-01T08:00:00Z",
       "firstSeenAt": "2026-12-08T18:16:32.891955Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -15058,7 +15309,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 38
+      "seenCount": 39
     },
     {
       "id": "live-520ccb4134a1dae308492234",
@@ -15509,11 +15760,11 @@
       "providerType": "rsshub",
       "engine": null,
       "query": "梦回甄嬛传 游戏",
-      "description": "Length: 08:10 AuthorID: 395344756 Play: 206 Favorite: 1 Danmaku: 0 Comment: 0 Match By: title,tag",
+      "description": "Length: 08:10 AuthorID: 395344756 Play: 210 Favorite: 1 Danmaku: 0 Comment: 0 Match By: title,tag",
       "publishedAt": "2026-11-30T15:20:33Z",
       "firstSeenAt": "2026-12-18T21:56:18.497777Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -15530,7 +15781,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 36
+      "seenCount": 37
     },
     {
       "id": "live-2f5f51beecf031e1c541a236",
@@ -15796,8 +16047,8 @@
       "description": "Length: 11:47 AuthorID: 434352661 Play: 241 Favorite: 1 Danmaku: 0 Comment: 0 Match By: title",
       "publishedAt": "2026-11-29T13:48:54Z",
       "firstSeenAt": "2026-12-13T13:23:04.290555Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -15814,7 +16065,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 47
+      "seenCount": 48
     },
     {
       "id": "live-0d08babc37c13167e66c5894",
@@ -16188,8 +16439,8 @@
       "description": "三七互娱新游《我在古代有座城》 增投冲榜；米哈游模拟经营新游即将上线；传奇手游《烈焰觉醒》10个月流水破40亿｜周报 QQ News",
       "publishedAt": "2026-11-28T08:00:00Z",
       "firstSeenAt": "2026-12-02T02:17:27.528524Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -16206,7 +16457,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 112
+      "seenCount": 114
     },
     {
       "id": "live-d84ab2831f84534a03b3f78b",
@@ -23631,6 +23882,72 @@
       "seenCount": 1
     },
     {
+      "id": "live-3ce95f691ea4c602d1345183",
+      "title": "《甄嬛传》小游戏大乱斗，有人靠AI漫剧摸到微信畅销榜第16名",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27d7f0348db962600d2c4da91ed&url=https%3A%2F%2Fwww.msn.com%2Fzh-cn%2Fentertainment%2F%25E9%2580%259A%25E7%2594%25A8%2F%25E7%2594%2584%25E5%25AC%259B%25E4%25BC%25A0-%25E5%25B0%258F%25E6%25B8%25B8%25E6%2588%258F%25E5%25A4%25A7%25E4%25B9%25B1%25E6%2596%2597-%25E6%259C%2589%25E4%25BA%25BA%25E9%259D%25A0ai%25E6%25BC%25AB%25E5%2589%25A7%25E6%2591%25B8%25E5%2588%25B0%25E5%25BE%25AE%25E4%25BF%25A1%25E7%2595%2585%25E9%2594%2580%25E6%25A6%259C%25E7%25AC%25AC16%25E5%2590%258D%2Far-AA2iaxSr&c=4922146544058409152&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "梦回甄嬛传 游戏",
+      "description": "很长一段时间里，国内游戏行业对「女性向游戏」的认知，几乎与叠纸代表的乙女游戏划上等号。这类游戏特征很明显：精致的美术乃至次世代品质，多男主情感线，细腻的大女主叙事，核心用户抓牢年轻的核心女性玩家。 当然，这类女性向游戏的天花板也很高 ...",
+      "publishedAt": "2026-11-24T18:04:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 16,
+      "isRelevant": false,
+      "matchedAliases": [],
+      "matchedTerms": [
+        "小游戏",
+        "游戏"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
+      "id": "live-1d82a764f217f95aa62d3964",
+      "title": "《甄嬛传》小游戏大乱斗，有人靠AI漫剧摸到微信畅销榜第16名",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27e1b074e5b9954e73c86fdb7be&url=https%3A%2F%2Fwww.msn.com%2Fzh-cn%2Fentertainment%2F%25E9%2580%259A%25E7%2594%25A8%2F%25E7%2594%2584%25E5%25AC%259B%25E4%25BC%25A0-%25E5%25B0%258F%25E6%25B8%25B8%25E6%2588%258F%25E5%25A4%25A7%25E4%25B9%25B1%25E6%2596%2597-%25E6%259C%2589%25E4%25BA%25BA%25E9%259D%25A0ai%25E6%25BC%25AB%25E5%2589%25A7%25E6%2591%25B8%25E5%2588%25B0%25E5%25BE%25AE%25E4%25BF%25A1%25E7%2595%2585%25E9%2594%2580%25E6%25A6%259C%25E7%25AC%25AC16%25E5%2590%258D%2Far-AA2iaxSr&c=4922146544058409152&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "梦回甄嬛传 小游戏",
+      "description": "很长一段时间里，国内游戏行业对「女性向游戏」的认知，几乎与叠纸代表的乙女游戏划上等号。这类游戏特征很明显：精致的美术乃至次世代品质，多男主情感线，细腻的大女主叙事，核心用户抓牢年轻的核心女性玩家。 当然，这类女性向游戏的天花板也很高 ...",
+      "publishedAt": "2026-11-24T18:04:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 16,
+      "isRelevant": false,
+      "matchedAliases": [],
+      "matchedTerms": [
+        "小游戏",
+        "游戏"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
       "id": "live-b0eb0ed79ac75d1a6d0c6931",
       "title": "《甄嬛传》小游戏大乱斗，有人靠AI漫剧摸到微信畅销榜第16名！",
       "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b093e08ebdc46d29dc2db042f972607&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20261124A0G5WU00&c=3089283727602376732&mkt=en-us",
@@ -23878,8 +24195,8 @@
       "description": "Length: 12:35 AuthorID: 4475565 Play: 46 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
       "publishedAt": "2026-11-24T09:32:39Z",
       "firstSeenAt": "2026-11-24T09:50:44.071142Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -23896,7 +24213,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 74
+      "seenCount": 75
     },
     {
       "id": "live-4fabdd5b9053f9f6a554dc1d",
@@ -23910,8 +24227,8 @@
       "description": "《甄嬛传》小游戏大乱斗，有人靠AI漫剧摸到微信畅销榜第16名！ QQ News",
       "publishedAt": "2026-11-24T08:00:00Z",
       "firstSeenAt": "2026-11-25T21:38:55.446755Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -23929,7 +24246,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 109
+      "seenCount": 111
     },
     {
       "id": "live-bd199188ae3bea6c6748ca3a",
@@ -29099,8 +29416,8 @@
       "description": "《史瑞克2 重制版》Steam评价不佳：原因分析 games.gg",
       "publishedAt": "2026-11-14T08:00:00Z",
       "firstSeenAt": "2026-11-23T23:50:42.389924Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -29115,7 +29432,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 69
+      "seenCount": 70
     },
     {
       "id": "live-43c1b9b401f64d2173e34e74",
@@ -29818,11 +30135,11 @@
       "providerType": "rsshub",
       "engine": null,
       "query": "梦回甄嬛传 游戏",
-      "description": "Length: 07:26 AuthorID: 395344756 Play: 144 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,tag",
+      "description": "Length: 07:26 AuthorID: 395344756 Play: 145 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,tag",
       "publishedAt": "2026-11-12T15:07:08Z",
       "firstSeenAt": "2026-11-20T07:10:10.726096Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -29839,7 +30156,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 68
+      "seenCount": 69
     },
     {
       "id": "live-d1110906c3646419dff9d913",
@@ -29980,8 +30297,8 @@
       "description": "Length: 08:55 AuthorID: 3546948518808063 Play: 102 Favorite: 0 Danmaku: 0 Comment: 0 梦回甄嬛传 Match By: title,description,tag",
       "publishedAt": "2026-11-10T08:07:44Z",
       "firstSeenAt": "2026-11-20T07:10:10.726096Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -29998,7 +30315,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 64
+      "seenCount": 65
     },
     {
       "id": "live-a4c3960dfdb9aef740d7d163",
@@ -30104,8 +30421,8 @@
       "description": "Length: 10:49 AuthorID: 48054638 Play: 109 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
       "publishedAt": "2026-11-09T10:26:44Z",
       "firstSeenAt": "2026-11-20T07:10:10.726096Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -30122,7 +30439,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 62
+      "seenCount": 63
     },
     {
       "id": "live-aecd2b47596deed306957777",
@@ -30538,8 +30855,8 @@
       "description": "10月微信小游戏畅销榜Top 100：换血近三成、《三冰》登顶《地宫大爆破》第11 QQ News",
       "publishedAt": "2026-11-05T08:00:00Z",
       "firstSeenAt": "2026-11-23T23:50:42.389924Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -30557,7 +30874,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 100
+      "seenCount": 102
     },
     {
       "id": "live-e3535a0b7fffec980700daff",
@@ -30601,8 +30918,8 @@
       "description": "Length: 06:52 AuthorID: 3690979569699035 Play: 104 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,author,tag",
       "publishedAt": "2026-11-05T07:49:39Z",
       "firstSeenAt": "2026-12-28T22:23:28.124024Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -30619,7 +30936,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 6
+      "seenCount": 7
     },
     {
       "id": "live-b091739fbb77085b13b92a59",
@@ -30633,8 +30950,8 @@
       "description": "Length: 06:54 AuthorID: 3690979569699035 Play: 114 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,author,tag",
       "publishedAt": "2026-11-05T07:48:27Z",
       "firstSeenAt": "2026-12-13T13:23:04.290555Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "搜索 Feed",
       "accessLevel": "搜索 Feed",
       "platform": "bilibili",
@@ -30651,7 +30968,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 13
+      "seenCount": 14
     },
     {
       "id": "live-e289920f1c9167b467198b2e",
@@ -31668,8 +31985,8 @@
       "description": "当大肥鱼开始替人找游戏，独立开发者反而更难了？ 游戏陀螺",
       "publishedAt": "2026-11-03T08:00:00Z",
       "firstSeenAt": "2026-11-23T23:50:42.389924Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -31684,7 +32001,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 65
+      "seenCount": 66
     },
     {
       "id": "live-2eed734c7fc1776e3f77d973",
@@ -31730,8 +32047,8 @@
       "description": "Q3财报季：游戏公司“盈亏图鉴” Sohu",
       "publishedAt": "2026-11-03T08:00:00Z",
       "firstSeenAt": "2026-12-04T07:52:50.487521Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -31748,7 +32065,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 118
+      "seenCount": 120
     },
     {
       "id": "live-2e825208dec7db2bad3f535c",
@@ -31762,8 +32079,8 @@
       "description": "很会赚钱的游戏巨头，单季亏损了 维科号",
       "publishedAt": "2026-11-03T08:00:00Z",
       "firstSeenAt": "2026-12-07T08:01:24.123154Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -31780,7 +32097,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 43
+      "seenCount": 45
     },
     {
       "id": "live-1acf18e2b7beed19da8af1c7",
@@ -32115,8 +32432,8 @@
       "description": "权威！10月百强小游戏：西山居、三七互娱新品亮眼，星邦互娱空降TOP10，飞鱼科技、杭州游卡高增 news.qq.com",
       "publishedAt": "2026-11-02T08:00:00Z",
       "firstSeenAt": "2026-11-20T07:10:10.726096Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -32135,7 +32452,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 159
+      "seenCount": 161
     },
     {
       "id": "live-f4af9caf56fa22082338396c",
@@ -32149,8 +32466,8 @@
       "description": "SLG占海外收入近50%，MMO下滑后，游戏大厂如何转型? 36Kr",
       "publishedAt": "2026-11-02T08:00:00Z",
       "firstSeenAt": "2026-11-20T20:11:45.718215Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -32167,7 +32484,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 137
+      "seenCount": 139
     },
     {
       "id": "live-f5e3b8741003a7ac56f60227",
@@ -33395,8 +33712,8 @@
       "description": "投资收益波动之下，三七互娱第三季度由盈转亏 国际金融报",
       "publishedAt": "2026-10-30T07:00:00Z",
       "firstSeenAt": "2026-10-31T05:36:23.156582Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -33413,7 +33730,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 55
+      "seenCount": 56
     },
     {
       "id": "live-bf2b06a7b61cfe0e4b051502",
@@ -35197,9 +35514,9 @@
     },
     {
       "id": "live-db86dc7ba4d899b1e8f124d8",
-      "title": "10月27日微信小游戏畅销榜Top100：三国：冰河时代连续第2天霸榜，9款新上榜 - QQ News",
+      "title": "10月27日微信小游戏畅销榜Top100：三国：冰河时代连续第2天霸榜，9款新上榜 - 腾讯新闻",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tSmdjd0ZtSnU5dEV4OVp0aXlIeV9GaldvV1htd1NOZ3ZhSHg0T2NITnZYYWN3RUVqUDVKcW9rRFNLM2xxVkJ3NHhLLU5VSVZBODRhYW1R?oc=5",
-      "source": "QQ News",
+      "source": "腾讯新闻",
       "provider": "Google News RSS",
       "providerType": "news_rss",
       "engine": null,
@@ -35207,8 +35524,8 @@
       "description": "10月27日微信小游戏畅销榜Top100：三国：冰河时代连续第2天霸榜，9款新上榜 news.qq.com",
       "publishedAt": "2026-10-27T07:00:00Z",
       "firstSeenAt": "2026-11-20T07:10:10.726096Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -35226,7 +35543,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 133
+      "seenCount": 135
     },
     {
       "id": "live-e26e2be46e419bb032507f20",
@@ -37834,8 +38151,8 @@
       "description": "啊哈，在很多地方都看了这游戏广告的，最终选择在tap下载玩。 💡游戏创意： 剧情感觉好有趣啊，我是宫女，三线间谍宫女。而不是这些年看烂了的主角视角 🎮可玩性： 也玩过一些二合游戏，这个也还行，中规中矩。 美术和剧情很还原，一开始就是很多名场面，画的很像",
       "publishedAt": "2026-10-22T07:34:44Z",
       "firstSeenAt": "2026-10-22T11:48:01.797198Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -37852,7 +38169,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 171
+      "seenCount": 172
     },
     {
       "id": "live-41e87f03cc1287f121142756",
@@ -37866,8 +38183,8 @@
       "description": "他们在《原神》里做出了自己的第一款游戏 QQ News",
       "publishedAt": "2026-10-22T07:00:00Z",
       "firstSeenAt": "2026-10-24T10:55:57.885468Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -37882,7 +38199,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 33
+      "seenCount": 34
     },
     {
       "id": "live-6c8c6552fc67cf148c304d0e",
@@ -41443,8 +41760,8 @@
       "description": "剧情可以，画风也很萌，但是都后期需要的体力太多，有时候差事两天才能完成，感觉体力设置的很不合理。后期需要乘四才能更快的获得道具而不枯燥，这个设计的很好，但它并不会增加体力，所以满体力，大概点二十五下体力就耗尽了，但是差事需要的体力也大概翻了四五倍，玩上头了想充个钱发现充了钱还差很多就很离谱",
       "publishedAt": "2026-10-18T00:12:23Z",
       "firstSeenAt": "2026-10-18T04:28:42.059113Z",
-      "lastSeenAt": "2026-12-30T14:20:17.595198Z",
-      "collectedAt": "2026-12-30T14:20:17.595198Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -41461,7 +41778,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 115
+      "seenCount": 116
     },
     {
       "id": "live-b1c4f2899b61b4f28fc810da",
@@ -45269,6 +45586,36 @@
       "firstSeenAt": "2026-12-30T23:36:08.916391Z",
       "lastSeenAt": "2026-12-30T23:36:08.916391Z",
       "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": null,
+      "gameName": null,
+      "relevanceScore": 35,
+      "isRelevant": true,
+      "matchedAliases": [],
+      "matchedTerms": [],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
+      "id": "live-4d673ca595ffe208bd5dfcb2",
+      "title": "舆情监测公司推荐：电商、游戏、科技行业应如何匹配不同服务商",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27eb31b42e0b79a25ec4a5d4066&url=http%3A%2F%2Fwww.wabei.cn%2FHome%2FNews%2F366493&c=9060977357674465467&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "小游戏 行业 舆情",
+      "description": "在电商、游戏和科技行业，品牌声誉已经不再只是公关部门的“后台工作”。一次商品差评集中爆发、一场版本更新争议、一段高管言论被二次解读，都可能在几小时内扩散成跨平台舆情事件。对电商企业而言，舆情直接关联转化率和店铺口碑；对游戏企业而言 ...",
+      "publishedAt": "2026-10-16T03:38:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -49467,6 +49814,39 @@
       "firstSeenAt": "2026-12-30T23:36:08.916391Z",
       "lastSeenAt": "2026-12-30T23:36:08.916391Z",
       "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 16,
+      "isRelevant": false,
+      "matchedAliases": [],
+      "matchedTerms": [
+        "小游戏",
+        "游戏"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
+      "id": "live-5239459d84d8e827fe4578b6",
+      "title": "商业游戏蹭甄嬛传IP，法院主持调解：游戏下架，赔偿原作者5万元",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27e1b074e5b9954e73c86fdb7be&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20261015A09U8800&c=13679372560334681696&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "梦回甄嬛传 小游戏",
+      "description": "当“甄嬛传”中的人物关系、经典桥段搬进小游戏，是创意“玩梗”，还是侵权“越界”？近日，四川自贸区法院审结两起作家流潋紫与某娱乐公司之间的著作权权属、侵权纠纷及不正当竞争纠纷案。 游戏蹭IP未授权、未署名引发维权 原告流潋紫所著小说《后宫 ...",
+      "publishedAt": "2026-10-15T09:34:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -62595,8 +62975,8 @@
       "description": "这Q版画风简直长在我心巴上！萌得我想直接上手rua，晓初可爱到犯规，每个小主都特有个人特色，一眼就能认出来，完全不会脸盲。场景颜色看着也舒服，人物表情活灵活现的，连个小眼神都有戏，跟剧里角色一模一样，华妃翻白眼那劲儿都做出来了，可爱到爆！就盼着以后能多出点Q版皮肤、表情包",
       "publishedAt": "2026-10-08T15:04:06Z",
       "firstSeenAt": "2026-10-08T23:19:23.402471Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -62613,7 +62993,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 236
+      "seenCount": 237
     },
     {
       "id": "live-9fc1d8e589dc74b2ebabb16e",
@@ -65790,8 +66170,8 @@
       "description": "《甄嬛传》手游：女生向宫廷模拟经营新游，值得预约吗 17173",
       "publishedAt": "2026-10-08T07:00:00Z",
       "firstSeenAt": "2026-10-08T23:19:23.402471Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -65806,7 +66186,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 194
+      "seenCount": 195
     },
     {
       "id": "live-e6b21ff6eeb97c7f6db3a13c",
@@ -67347,8 +67727,8 @@
       "description": "ACE COMBAT 8: WINGS OF THEVE 全攻略：S级评价与配装指南 games.gg",
       "publishedAt": "2026-10-04T07:00:00Z",
       "firstSeenAt": "2026-11-03T14:08:25.523432Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -67363,7 +67743,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 17
+      "seenCount": 18
     },
     {
       "id": "live-e887e8ad2d8a618bd368101e",
@@ -68708,8 +69088,8 @@
       "description": "9月30日微信小游戏畅销榜Top100：三国：冰河时代连续第3天霸榜，11款新上榜 QQ News",
       "publishedAt": "2026-10-01T07:00:00Z",
       "firstSeenAt": "2026-12-12T22:04:50.666805Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -68727,7 +69107,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 91
+      "seenCount": 93
     },
     {
       "id": "live-9192ab784b50310140333bd7",
@@ -70274,6 +70654,36 @@
       "firstSeenAt": "2026-12-30T23:36:08.916391Z",
       "lastSeenAt": "2026-12-30T23:36:08.916391Z",
       "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": null,
+      "gameName": null,
+      "relevanceScore": 35,
+      "isRelevant": true,
+      "matchedAliases": [],
+      "matchedTerms": [],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
+      "id": "live-19839a7d4fc671b77da5516a",
+      "title": "《三国：谋定天下》各平台真实玩家评价与选购参考指南",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27f70f44d1f8e04ea812b38ba75&url=https%3A%2F%2Fwww.ali213.net%2Fnews%2Fhtml%2F2026-9%2F1043867.html&c=8427032112746944202&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "小游戏 玩家 评价",
+      "description": "《三国：谋定天下》在TapTap、B站、App Store等主流平台的评分稳定在7.8-8.2分之间，好评率约75%，处于SLG品类上游水平。本次评分统计时间为2026年9月，评分为动态数据，后续可能随版本更新、玩家体验变化产生波动，所有数据均来自各应用商店公开可查的页面。",
+      "publishedAt": "2026-09-29T09:31:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -72288,8 +72698,8 @@
       "description": "《艾奇菲尔德高中：摇滚校园》登陆PS5！商店玩家评价两极分化 3dmgame.com",
       "publishedAt": "2026-09-28T07:00:00Z",
       "firstSeenAt": "2026-09-28T05:20:46.069118Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -72304,7 +72714,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 177
+      "seenCount": 178
     },
     {
       "id": "live-287ecc845d3e53701082f14d",
@@ -72378,8 +72788,8 @@
       "description": "9月27日微信小游戏畅销榜Top100：向僵尸开炮连续第4天霸榜，5款新上榜 QQ News",
       "publishedAt": "2026-09-28T07:00:00Z",
       "firstSeenAt": "2026-12-22T00:29:41.414625Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -72397,7 +72807,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 44
+      "seenCount": 46
     },
     {
       "id": "live-abda83f735eae4065b18b244",
@@ -72780,8 +73190,8 @@
       "description": "玩过小程序版的，前期挺好玩，礼包也不算很贵。但随着等级增加，体力消耗越来越大，一天那种合成要求高的任务都交不了一两个。更没想到的是大部分礼包价格翻了3-4倍，本来6块还是8块可以买100体力之类的礼包已经没有了，同样的礼包翻了几倍。而且花几十块钱买一个礼包只能用不到5分钟就用完了，任务一个没做完。各种交任务活动因为等级高了，合成要求高了很难拿不到排名奖励。😮‍💨 老玩家体验太差了，推荐就玩一周，2周之后纯折磨。",
       "publishedAt": "2026-09-27T02:54:44Z",
       "firstSeenAt": "2026-09-27T05:16:06.386845Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -72798,7 +73208,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 238
+      "seenCount": 239
     },
     {
       "id": "live-e8e9ad361ef60264463983bf",
@@ -72940,8 +73350,8 @@
       "description": "独立游戏开发者们，别再参加gamejam了 gcores.com",
       "publishedAt": "2026-09-26T09:55:54Z",
       "firstSeenAt": "2026-09-26T11:22:09.714538Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -72956,7 +73366,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 109
+      "seenCount": 110
     },
     {
       "id": "live-cbbb052bc412a2836af6913a",
@@ -74662,8 +75072,8 @@
       "description": "三字《甄嬛传》手游如何做出差异化：甄过瘾的宫廷模拟经营 17173",
       "publishedAt": "2026-09-24T07:00:00Z",
       "firstSeenAt": "2026-10-06T00:01:42.853690Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -74678,7 +75088,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 184
+      "seenCount": 185
     },
     {
       "id": "live-bee834e798c9b75699c7344d",
@@ -74692,8 +75102,8 @@
       "description": "《甄嬛传》手游：正版授权的宫廷模拟经营，位分晋升与多线养成怎么玩 17173",
       "publishedAt": "2026-09-24T07:00:00Z",
       "firstSeenAt": "2026-10-06T18:20:04.612936Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -74708,7 +75118,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 200
+      "seenCount": 202
     },
     {
       "id": "live-bb60a05bb43bf9ed03bb9e82",
@@ -103087,6 +103497,103 @@
       "seenCount": 1
     },
     {
+      "id": "live-79959f3ec941d2cbbc8865f1",
+      "title": "认准三字\"甄嬛传\"！宫廷模拟经营爱好者不能错过",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27d7f0348db962600d2c4da91ed&url=https%3A%2F%2Fnews.17173.com%2Fcontent%2F09152026%2F200602980.shtml&c=184518556605546552&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "梦回甄嬛传 游戏",
+      "description": "三字《甄嬛传》手游模拟经营双线玩法，宫斗晋升+治愈日常，200万预约解锁贵妃时装，抢先预约！ 三款甄嬛传手游我都下载玩了一遍，先给结论 我是宫廷养成加模拟经营类的老玩家了，这类游戏前前后后玩了五六年。最近名字里带\"甄嬛传\"三个字的新手游 ...",
+      "publishedAt": "2026-09-15T13:06:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 8,
+      "isRelevant": false,
+      "matchedAliases": [],
+      "matchedTerms": [
+        "游戏"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
+      "id": "live-f74600d4389f6480c5e2b6de",
+      "title": "认准三字\"甄嬛传\"！宫廷模拟经营爱好者不能错过",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27e1b074e5b9954e73c86fdb7be&url=https%3A%2F%2Fnews.17173.com%2Fcontent%2F09152026%2F200602980.shtml&c=184518556605546552&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "梦回甄嬛传 小游戏",
+      "description": "三字《甄嬛传》手游模拟经营双线玩法，宫斗晋升+治愈日常，200万预约解锁贵妃时装，抢先预约！ 三款甄嬛传手游我都下载玩了一遍，先给结论 我是宫廷养成加模拟经营类的老玩家了，这类游戏前前后后玩了五六年。最近名字里带\"甄嬛传\"三个字的新手游 ...",
+      "publishedAt": "2026-09-15T13:06:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 8,
+      "isRelevant": false,
+      "matchedAliases": [],
+      "matchedTerms": [
+        "游戏"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
+      "id": "live-9fd98b5b0a380497230c435b",
+      "title": "“甄嬛传”开全渠道预约了！一篇教你玩转三字甄式宫廷经营日常！",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27e1b074e5b9954e73c86fdb7be&url=https%3A%2F%2Fnews.17173.com%2Fcontent%2F09152026%2F200510364.shtml&c=15478574531732737841&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "梦回甄嬛传 小游戏",
+      "description": "《甄嬛传》手游全渠道预约开启！宫廷模拟经营，双线玩法：晋升争位或撸猫日常。御膳房、小游戏、华服收集，预约赢头像框和时装，2026年公测，速来预约 姐妹们，宫里真的开门了。作为一个把 76 集盘到出油、又在两轮内测里泡过的测评人，我原本最怕的 ...",
+      "publishedAt": "2026-09-15T13:06:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 16,
+      "isRelevant": false,
+      "matchedAliases": [],
+      "matchedTerms": [
+        "小游戏",
+        "游戏"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
       "id": "live-d7106c8989a1bc7b5fa4c9d8",
       "title": "夏日微醺 - 5星",
       "url": "https://www.taptap.cn/review/50418957",
@@ -109979,8 +110486,8 @@
       "description": "AI时代的4399 沉浸式小游戏狂欢让我玩嗨了 eu.36kr.com",
       "publishedAt": "2026-09-13T07:00:00Z",
       "firstSeenAt": "2026-09-28T23:14:51.463549Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -109995,7 +110502,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 23
+      "seenCount": 24
     },
     {
       "id": "live-83338e8e0ba05f9acad03ecb",
@@ -115182,8 +115689,8 @@
       "description": "2026年8月小游戏百强榜：休闲游戏风向大转变 财富号",
       "publishedAt": "2026-09-09T07:00:00Z",
       "firstSeenAt": "2026-09-27T05:16:06.386845Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -115201,7 +115708,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 117
+      "seenCount": 119
     },
     {
       "id": "live-d2b9a114f69428b43f13dff9",
@@ -119946,8 +120453,8 @@
       "description": "$三七互娱(SZ002555)$与《英雄没有闪》开发商爱普雷的第二次合作新品《梦回甄嬛传》，下半年国内市场三七终于拿出一... 雪球",
       "publishedAt": "2026-09-08T07:00:00Z",
       "firstSeenAt": "2026-11-20T07:10:10.726096Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -119966,7 +120473,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 166
+      "seenCount": 168
     },
     {
       "id": "live-73ef05305bc234b4f89abc25",
@@ -138086,6 +138593,76 @@
       "seenCount": 1
     },
     {
+      "id": "live-b99a572d6b104997eb9cc373",
+      "title": "梦回甄嬛传手机版",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27d7f0348db962600d2c4da91ed&url=https%3A%2F%2Fxin.52pk.com%2Fgame%2F227266.html&c=10764713711029526958&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "梦回甄嬛传 游戏",
+      "description": "游戏类型：休闲游戏更新时间：2026-09-01 15:39 游戏版本： v1.12 游戏语言：中文 游戏大小：791.92M 游戏开发者：广州盈心网络科技有限公司 备案号：粤ICP备2023142721号-111A 相关版本 ...",
+      "publishedAt": "2026-09-01T08:40:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 68,
+      "isRelevant": true,
+      "matchedAliases": [
+        "梦回甄嬛传"
+      ],
+      "matchedTerms": [
+        "游戏",
+        "广州盈心"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
+      "id": "live-24133eb1a58fa5b986e43dc0",
+      "title": "梦回甄嬛传手机版",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27e1b074e5b9954e73c86fdb7be&url=https%3A%2F%2Fxin.52pk.com%2Fgame%2F227266.html&c=10764713711029526958&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "梦回甄嬛传 小游戏",
+      "description": "游戏类型：休闲游戏更新时间：2026-09-01 15:39 游戏版本： v1.12 游戏语言：中文 游戏大小：791.92M 游戏开发者：广州盈心网络科技有限公司 备案号：粤ICP备2023142721号-111A 相关版本 ...",
+      "publishedAt": "2026-09-01T08:40:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": "mhzhz",
+      "gameName": "梦回甄嬛传",
+      "relevanceScore": 68,
+      "isRelevant": true,
+      "matchedAliases": [
+        "梦回甄嬛传"
+      ],
+      "matchedTerms": [
+        "游戏",
+        "广州盈心"
+      ],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
       "id": "live-1baa08a54c8d9ed46721a4ca",
       "title": "[游推] Steam生存游戏节，5折以上折扣合作游戏5选 - 게임메카",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90ZHBkbDVlSmJ3TTJ2QVFGUHlxSmw1STJLUlFBRHpMazA5UV9FS1h3cE93cmNmTk9helJGOHZObU1aUERHZ185ZzVjNFctUE5xcG85Z0VwU0Y2THBl?oc=5",
@@ -139581,8 +140158,8 @@
       "description": "综合来说，这个游戏是我见过最有诚意的IP改编之一。剧情还原度很高，名场面目前我玩下来也是高度还原，美术画风比较偏治愈美萌，玩法轻松，最重要的是真的懂我们剧粉的心，知道我们想要什么。虽然现在的版本还有一些可以打磨的地方，但整体已经超出预期了，至少真的在剧情上做的蛮好的。冲着这份用心，五星先奉上，祝游戏大火，也希望官方多听玩家的建议，把产品做得越来越好，让更多剧粉圆梦！",
       "publishedAt": "2026-08-28T01:49:21Z",
       "firstSeenAt": "2026-09-03T07:17:41.861696Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -139599,7 +140176,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 306
+      "seenCount": 307
     },
     {
       "id": "live-e20b8c9205ca72ed4fa5c5a1",
@@ -139765,8 +140342,8 @@
       "description": "一袭红衣的华妃真的太美了！感觉美术品质很好啊！侧脸祈祷的嬛嬛也不错，甄嬛传看了好几遍了，很喜欢剧情，希望能有更多得剧情还原和名场面重现吧！看评论应该是合成游戏，还好不是宫斗游戏，不想玩的这么累，轻松一点就好。期待游戏快点上线！",
       "publishedAt": "2026-08-27T02:10:26Z",
       "firstSeenAt": "2026-09-03T07:17:41.861696Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -139783,7 +140360,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 306
+      "seenCount": 307
     },
     {
       "id": "live-5eb321ee69f2094c4e3e2000",
@@ -139925,8 +140502,8 @@
       "description": "米哈游新作亮相科隆游戏展丨游值洞察 21jingji.com",
       "publishedAt": "2026-08-26T07:00:00Z",
       "firstSeenAt": "2026-09-03T02:56:10.376242Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -139943,7 +140520,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 427
+      "seenCount": 429
     },
     {
       "id": "live-333e9300fecd6777d1439841",
@@ -139989,8 +140566,8 @@
       "description": "三七互娱上半年净利润增26%：二十余款新游蓄势待发，AI赋能研运全链路 timeline.sohu.com",
       "publishedAt": "2026-08-26T07:00:00Z",
       "firstSeenAt": "2026-09-25T21:33:17.408483Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -140007,7 +140584,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 117
+      "seenCount": 119
     },
     {
       "id": "live-ad249d553731dd58ae1b684d",
@@ -140086,8 +140663,8 @@
       "description": "之前刷短视频刷到就点进去玩儿了，而且他们视频质量说实话挺高的，感觉不像是随便ai出来的，感觉更像是手搓。刚好看tap这里好像还是预约状态，应该他们就只先上小程序，于是拉着朋友一起预约了！我们俩从大学开始就一起刷甄嬛传，台词都能背下来了，现在终于有个游戏能一起玩了，想想就激动。而且可以一边玩一边讨论剧情，聊聊当年一起磕的CP，感叹一下谁又意难平了，感觉追剧的日子又回来了啊是谁懂。这种能和姐妹分享的快乐，比游戏本身让人期待。游戏里还可以加好友，培养亲密度，甄学家们康康我！期待一波tap上线吧！还有就是tap论坛的互动能不能多点！！！",
       "publishedAt": "2026-08-26T02:45:29Z",
       "firstSeenAt": "2026-09-03T07:17:41.861696Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -140104,7 +140681,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 306
+      "seenCount": 307
     },
     {
       "id": "live-53358e6c12d0f74ab5275c86",
@@ -140132,8 +140709,8 @@
       "description": "这个Q版画风，真的长在我的审美上！萌得让人想rua，晓初真的超级萌啊，而且小主们一个个都有辨识度，特别有每个人的神韵！不会像有些游戏那样千人一面。场景的色调也挺舒服，人物表情也做得生动，一个小眼神都是戏，完全就是剧里那些角色的Q版复刻，华妃的翻白眼都还原了（特别可爱！！！）。期待后续会有更多Q版的皮肤或者表情包之类的，以及官方考不考虑出周边[表情_吃瓜][表情_吃瓜][表情_吃瓜]（勾引jpg.）",
       "publishedAt": "2026-08-25T09:28:24Z",
       "firstSeenAt": "2026-09-03T07:17:41.861696Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -140150,7 +140727,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 308
+      "seenCount": 309
     },
     {
       "id": "live-b6875cf6c72eb472062d9973",
@@ -140386,8 +140963,8 @@
       "description": "在小程序刷到过，玩了玩感觉还不错，正好又看到tap这边开预约了，就来留言一下。整体玩法还比较休闲吧，摸鱼时间玩很合适，偶尔上去清一下体力就好。然后剧情方面的话，我觉得改写的还不错，我作为一个进入剧中的旁观者，看着剧情的发展，并且改写，我感觉这个设计还是不错的，而且整体画风我很喜欢，不是粗制烂造的ai感，我感觉角色设计的还是都比较有灵魂的。期待一下tap上线吧...【就不给满分了，怕游戏官方骄傲[表情_酷]】",
       "publishedAt": "2026-08-25T02:48:52Z",
       "firstSeenAt": "2026-09-03T07:17:41.861696Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "评论 Feed",
       "accessLevel": "评论 Feed",
       "platform": "taptap",
@@ -140404,7 +140981,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 346
+      "seenCount": 347
     },
     {
       "id": "live-9481a9d273df5d16216348d1",
@@ -141304,8 +141881,8 @@
       "description": "从商标抢注到平台下架，游戏出海的法律风险该怎么防？ enjoyglobal.net",
       "publishedAt": "2026-08-17T07:00:00Z",
       "firstSeenAt": "2026-09-04T16:20:07.891706Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -141320,7 +141897,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 265
+      "seenCount": 266
     },
     {
       "id": "live-f900d9e9bf60b8d91cab816d",
@@ -150875,6 +151452,36 @@
       "seenCount": 1
     },
     {
+      "id": "live-6804277a0f63eefb05a36b45",
+      "title": "聚焦精品化与长线经营，巨量引擎小游戏行业论坛在沪举行",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35f27eb31b42e0b79a25ec4a5d4066&url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-07-29%2Fdoc-iniknrrf5725341.shtml&c=3598598715886032026&mkt=en-us",
+      "source": "bing.com",
+      "provider": "Bing News RSS",
+      "providerType": "news_rss",
+      "engine": null,
+      "query": "小游戏 行业 舆情",
+      "description": "7月29日，2026巨量引擎小游戏行业生态发展论坛在上海举办。论坛披露的数据显示，2026年上半年抖音小游戏生态实现高速增长 ...",
+      "publishedAt": "2026-07-29T12:31:00Z",
+      "firstSeenAt": "2026-12-31T06:13:17.648150Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
+      "mode": "新闻 RSS",
+      "accessLevel": "新闻 RSS",
+      "platform": "news",
+      "platformLabel": "新闻/行业媒体",
+      "gameId": null,
+      "gameName": null,
+      "relevanceScore": 35,
+      "isRelevant": true,
+      "matchedAliases": [],
+      "matchedTerms": [],
+      "excludedTerms": [],
+      "isExcluded": false,
+      "rawProviderScore": null,
+      "analysisStatus": "unclassified",
+      "seenCount": 1
+    },
+    {
       "id": "live-2f8f426faa9683a6a34550c5",
       "title": "《黄油猫》移动版今日正式上线！首发限时12元，PC同步迎来新史低 - 机核GCORES",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QOV93SmV2RzNsWEdPWDM2a2lhS2hoY0l5cmZuM01pQWdlQnZkNmNxSGRSUnRWbTVGeGh4MEFadFJOa2pzVmVuazctekdpSjg?oc=5",
@@ -154666,8 +155273,8 @@
       "description": "构建游戏品牌声誉护城河：西安初星信息 UTen 幼狮全链路负面舆情维护体系 财富号",
       "publishedAt": "2026-07-26T07:00:00Z",
       "firstSeenAt": "2026-12-21T15:07:52.750867Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -154682,7 +155289,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 26
+      "seenCount": 27
     },
     {
       "id": "live-e0f75f26d2a079af1ee50db5",
@@ -154728,8 +155335,8 @@
       "description": "2026年7月国产/进口游戏版号出炉，3A大作《影之刃零》过审 sohu.com",
       "publishedAt": "2026-07-23T07:00:00Z",
       "firstSeenAt": "2026-09-03T02:56:10.985756Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -154746,7 +155353,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 435
+      "seenCount": 437
     },
     {
       "id": "live-1c7f6abbe4539b7222e908e6",
@@ -154820,8 +155427,8 @@
       "description": "“韩版TapTap”One Store全面引进微信小游戏！波克城市“吃到第一只螃蟹” news.qq.com",
       "publishedAt": "2026-07-21T07:00:00Z",
       "firstSeenAt": "2026-09-07T12:28:30.007837Z",
-      "lastSeenAt": "2026-12-30T23:36:08.916391Z",
-      "collectedAt": "2026-12-30T23:36:08.916391Z",
+      "lastSeenAt": "2026-12-31T06:13:17.648150Z",
+      "collectedAt": "2026-12-31T06:13:17.648150Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
@@ -154836,7 +155443,7 @@
       "isExcluded": false,
       "rawProviderScore": null,
       "analysisStatus": "unclassified",
-      "seenCount": 180
+      "seenCount": 181
     },
     {
       "id": "live-6d0232848a57ef5b75fc96db",
@@ -158752,576 +159359,6 @@
       "firstSeenAt": "2026-12-18T21:56:18.497777Z",
       "lastSeenAt": "2026-12-18T21:56:18.497777Z",
       "collectedAt": "2026-12-18T21:56:18.497777Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-e0194781c2beca531feb351e",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b261095bbf94a2292dc4668ca080a04&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-19T05:05:23.861011Z",
-      "lastSeenAt": "2026-12-19T05:05:23.861011Z",
-      "collectedAt": "2026-12-19T05:05:23.861011Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-fc787771b79948fb66e27cec",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b26717192504bbfbc25d802c6e8cf46&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-19T11:58:40.610162Z",
-      "lastSeenAt": "2026-12-19T11:58:40.610162Z",
-      "collectedAt": "2026-12-19T11:58:40.610162Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-185c5484c8551caadea9ddfa",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b26b8042dd040f99ac60506be7107b5&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-19T16:59:46.597418Z",
-      "lastSeenAt": "2026-12-19T16:59:46.597418Z",
-      "collectedAt": "2026-12-19T16:59:46.597418Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-4657c738fd12910b0e2a4568",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b26f39c9bc84a71b188adb54993bb42&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-19T21:14:02.707591Z",
-      "lastSeenAt": "2026-12-19T21:14:02.707591Z",
-      "collectedAt": "2026-12-19T21:14:02.707591Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-6416bb92268db5db4b712d5b",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b275fa5089f45ef96be37b1473836cc&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-ca",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-20T04:54:59.411716Z",
-      "lastSeenAt": "2026-12-20T04:54:59.411716Z",
-      "collectedAt": "2026-12-20T04:54:59.411716Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-0d1e12b401b7da1c8747d39b",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b27c5182f81403f857c29c0e8eaa382&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-20T12:07:51.005585Z",
-      "lastSeenAt": "2026-12-20T12:07:51.005585Z",
-      "collectedAt": "2026-12-20T12:07:51.005585Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-417416377fa247b143b41d8b",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b280dbf76a848d1b38c43d58bc96448&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-20T17:17:49.988482Z",
-      "lastSeenAt": "2026-12-20T17:17:49.988482Z",
-      "collectedAt": "2026-12-20T17:17:49.988482Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-14a62b552cac1dfad4738b1c",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2849992a4344779b3c5c9ebc1220ac&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-20T21:33:12.330262Z",
-      "lastSeenAt": "2026-12-20T21:33:12.330262Z",
-      "collectedAt": "2026-12-20T21:33:12.330262Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-4c1a1b674e84e36c5a91b429",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b28ba0ad477465bbbf7c201dcb89e22&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-21T05:32:56.916753Z",
-      "lastSeenAt": "2026-12-21T05:32:56.916753Z",
-      "collectedAt": "2026-12-21T05:32:56.916753Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-6e5025aaf1d584c54503bd36",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2940ca081e4ed2831971caa74c2a1b&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-21T15:07:52.750867Z",
-      "lastSeenAt": "2026-12-21T15:07:52.750867Z",
-      "collectedAt": "2026-12-21T15:07:52.750867Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-056f4de7af650b701f52441d",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b29c477a6b6463483a398ae7d482601&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-22T00:29:41.414625Z",
-      "lastSeenAt": "2026-12-22T00:29:41.414625Z",
-      "collectedAt": "2026-12-22T00:29:41.414625Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-f967c0d1a74bc979af886549",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2a8173b0ca4fc98c7c4d923a62d777&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-22T13:56:01.291392Z",
-      "lastSeenAt": "2026-12-22T13:56:01.291392Z",
-      "collectedAt": "2026-12-22T13:56:01.291392Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-3d078c32c489039879b8f1c1",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2b0141ecf547fa8637795d3c4c9cd5&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-22T23:01:20.454255Z",
-      "lastSeenAt": "2026-12-22T23:01:20.454255Z",
-      "collectedAt": "2026-12-22T23:01:20.454255Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-976d1044cf9ae2dd09bc8df9",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2b62947811489c9a6b4aa67ace44dd&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-23T05:56:34.870610Z",
-      "lastSeenAt": "2026-12-23T05:56:34.870610Z",
-      "collectedAt": "2026-12-23T05:56:34.870610Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-fa782116a346e7fe460eed2e",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2bcfc827344849acbc9509b1d5b59d&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-23T13:42:31.049596Z",
-      "lastSeenAt": "2026-12-23T13:42:31.049596Z",
-      "collectedAt": "2026-12-23T13:42:31.049596Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-08b7c87c915c139f77f6b32b",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2c50ede10e4c22b00225acf984907c&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-23T22:53:31.738304Z",
-      "lastSeenAt": "2026-12-23T22:53:31.738304Z",
-      "collectedAt": "2026-12-23T22:53:31.738304Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-07a2e47a0d7f0da7ea33c69a",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2d22650e044a318f3291afb91cd02a&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-24T13:47:16.087638Z",
-      "lastSeenAt": "2026-12-24T13:47:16.087638Z",
-      "collectedAt": "2026-12-24T13:47:16.087638Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-67f2bc7ba7af40d09ed72d89",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2da19e1e5a47908fec8bbce801adbf&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-24T22:50:05.163529Z",
-      "lastSeenAt": "2026-12-24T22:50:05.163529Z",
-      "collectedAt": "2026-12-24T22:50:05.163529Z",
-      "mode": "新闻 RSS",
-      "accessLevel": "新闻 RSS",
-      "platform": "news",
-      "platformLabel": "新闻/行业媒体",
-      "gameId": null,
-      "gameName": null,
-      "relevanceScore": 35,
-      "isRelevant": true,
-      "matchedAliases": [],
-      "matchedTerms": [],
-      "excludedTerms": [],
-      "isExcluded": false,
-      "rawProviderScore": null,
-      "analysisStatus": "unclassified",
-      "seenCount": 1
-    },
-    {
-      "id": "live-6ff4c86e4de2e685c920ef0e",
-      "title": "QuestMobile 2026手机游戏行业半年报告：手游APP与小游戏差异化明显 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2e0564f2884531819abc9b29f1f077&url=https%3A%2F%2Fnews.qq.com%2Frain%2Fa%2F20260721A0573A00&c=17518907876733578812&mkt=en-us",
-      "source": "bing.com",
-      "provider": "Bing News RSS",
-      "providerType": "news_rss",
-      "engine": null,
-      "query": "小游戏 行业 舆情",
-      "description": "手机游戏APP行业月活6.72亿，AI驱动游戏行业升级，游戏企业持续拓展海外市场 1、国内游戏产业热度持续攀升，AI技术全面赋能产品迭代，叠加多元新游持续供给，手机游戏APP行业用户规模同比增长至6.72亿 ...",
-      "publishedAt": "2026-07-21T04:58:00Z",
-      "firstSeenAt": "2026-12-25T05:55:46.513097Z",
-      "lastSeenAt": "2026-12-25T05:55:46.513097Z",
-      "collectedAt": "2026-12-25T05:55:46.513097Z",
       "mode": "新闻 RSS",
       "accessLevel": "新闻 RSS",
       "platform": "news",
